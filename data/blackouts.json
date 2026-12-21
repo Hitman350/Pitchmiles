@@ -1,0 +1,296 @@
+{
+  "_note": "Rules data for the optimiser. Phases: fixtures may only move to dates inside their own phase. Blackouts: (venue, date) pairs no match may use. 2024 polling dates are the ECI Lok Sabha phase dates for the state of each venue, with one day either side. 2026 assembly-election dates (Assam, Kerala, Tamil Nadu, West Bengal, Puducherry) are not added: they were not verified, which the README states. 2025 airport closures (9 to 15 May) fall inside the suspension, when no match was scheduled, so they need no entry. The real schedule was checked against every blackout here: none conflicts.",
+  "phases": {
+    "2023": [
+      {
+        "id": 1,
+        "from": "2023-03-31",
+        "to": "2023-05-21",
+        "reason": "Single published schedule"
+      }
+    ],
+    "2024": [
+      {
+        "id": 1,
+        "from": "2024-03-22",
+        "to": "2024-04-07",
+        "reason": "First part, published before the Lok Sabha dates were announced"
+      },
+      {
+        "id": 2,
+        "from": "2024-04-08",
+        "to": "2024-05-19",
+        "reason": "Second part, published after the election schedule"
+      }
+    ],
+    "2025": [
+      {
+        "id": 1,
+        "from": "2025-03-22",
+        "to": "2025-05-08",
+        "reason": "Original schedule up to the suspension on 9 May"
+      },
+      {
+        "id": 2,
+        "from": "2025-05-17",
+        "to": "2025-05-27",
+        "reason": "Resumed at six venues after the suspension"
+      }
+    ],
+    "2026": [
+      {
+        "id": 1,
+        "from": "2026-03-28",
+        "to": "2026-05-24",
+        "reason": "Treated as one phase: 2026 election phases were not verified"
+      }
+    ]
+  },
+  "blackouts": [
+    {
+      "venue": "kolkata",
+      "date": "2024-04-17",
+      "reason": "Ram Navami 2024: police unavailable (KKR v RR moved to 16 Apr)"
+    },
+    {
+      "venue": "chennai",
+      "date": "2024-04-18",
+      "reason": "2024 Lok Sabha polling in Tamil Nadu on 2024-04-19 (polling day ±1)"
+    },
+    {
+      "venue": "guwahati",
+      "date": "2024-04-18",
+      "reason": "2024 Lok Sabha polling in Assam on 2024-04-19 (polling day ±1)"
+    },
+    {
+      "venue": "jaipur",
+      "date": "2024-04-18",
+      "reason": "2024 Lok Sabha polling in Rajasthan on 2024-04-19 (polling day ±1)"
+    },
+    {
+      "venue": "chennai",
+      "date": "2024-04-19",
+      "reason": "2024 Lok Sabha polling in Tamil Nadu on 2024-04-19 (polling day ±1)"
+    },
+    {
+      "venue": "guwahati",
+      "date": "2024-04-19",
+      "reason": "2024 Lok Sabha polling in Assam on 2024-04-19 (polling day ±1)"
+    },
+    {
+      "venue": "jaipur",
+      "date": "2024-04-19",
+      "reason": "2024 Lok Sabha polling in Rajasthan on 2024-04-19 (polling day ±1)"
+    },
+    {
+      "venue": "chennai",
+      "date": "2024-04-20",
+      "reason": "2024 Lok Sabha polling in Tamil Nadu on 2024-04-19 (polling day ±1)"
+    },
+    {
+      "venue": "guwahati",
+      "date": "2024-04-20",
+      "reason": "2024 Lok Sabha polling in Assam on 2024-04-19 (polling day ±1)"
+    },
+    {
+      "venue": "jaipur",
+      "date": "2024-04-20",
+      "reason": "2024 Lok Sabha polling in Rajasthan on 2024-04-19 (polling day ±1)"
+    },
+    {
+      "venue": "bengaluru",
+      "date": "2024-04-25",
+      "reason": "2024 Lok Sabha polling in Karnataka on 2024-04-26 (polling day ±1)"
+    },
+    {
+      "venue": "guwahati",
+      "date": "2024-04-25",
+      "reason": "2024 Lok Sabha polling in Assam on 2024-04-26 (polling day ±1)"
+    },
+    {
+      "venue": "jaipur",
+      "date": "2024-04-25",
+      "reason": "2024 Lok Sabha polling in Rajasthan on 2024-04-26 (polling day ±1)"
+    },
+    {
+      "venue": "bengaluru",
+      "date": "2024-04-26",
+      "reason": "2024 Lok Sabha polling in Karnataka on 2024-04-26 (polling day ±1)"
+    },
+    {
+      "venue": "guwahati",
+      "date": "2024-04-26",
+      "reason": "2024 Lok Sabha polling in Assam on 2024-04-26 (polling day ±1)"
+    },
+    {
+      "venue": "jaipur",
+      "date": "2024-04-26",
+      "reason": "2024 Lok Sabha polling in Rajasthan on 2024-04-26 (polling day ±1)"
+    },
+    {
+      "venue": "bengaluru",
+      "date": "2024-04-27",
+      "reason": "2024 Lok Sabha polling in Karnataka on 2024-04-26 (polling day ±1)"
+    },
+    {
+      "venue": "guwahati",
+      "date": "2024-04-27",
+      "reason": "2024 Lok Sabha polling in Assam on 2024-04-26 (polling day ±1)"
+    },
+    {
+      "venue": "jaipur",
+      "date": "2024-04-27",
+      "reason": "2024 Lok Sabha polling in Rajasthan on 2024-04-26 (polling day ±1)"
+    },
+    {
+      "venue": "ahmedabad",
+      "date": "2024-05-06",
+      "reason": "2024 Lok Sabha polling in Gujarat on 2024-05-07 (polling day ±1)"
+    },
+    {
+      "venue": "bengaluru",
+      "date": "2024-05-06",
+      "reason": "2024 Lok Sabha polling in Karnataka on 2024-05-07 (polling day ±1)"
+    },
+    {
+      "venue": "guwahati",
+      "date": "2024-05-06",
+      "reason": "2024 Lok Sabha polling in Assam on 2024-05-07 (polling day ±1)"
+    },
+    {
+      "venue": "ahmedabad",
+      "date": "2024-05-07",
+      "reason": "2024 Lok Sabha polling in Gujarat on 2024-05-07 (polling day ±1)"
+    },
+    {
+      "venue": "bengaluru",
+      "date": "2024-05-07",
+      "reason": "2024 Lok Sabha polling in Karnataka on 2024-05-07 (polling day ±1)"
+    },
+    {
+      "venue": "guwahati",
+      "date": "2024-05-07",
+      "reason": "2024 Lok Sabha polling in Assam on 2024-05-07 (polling day ±1)"
+    },
+    {
+      "venue": "ahmedabad",
+      "date": "2024-05-08",
+      "reason": "2024 Lok Sabha polling in Gujarat on 2024-05-07 (polling day ±1)"
+    },
+    {
+      "venue": "bengaluru",
+      "date": "2024-05-08",
+      "reason": "2024 Lok Sabha polling in Karnataka on 2024-05-07 (polling day ±1)"
+    },
+    {
+      "venue": "guwahati",
+      "date": "2024-05-08",
+      "reason": "2024 Lok Sabha polling in Assam on 2024-05-07 (polling day ±1)"
+    },
+    {
+      "venue": "hyderabad",
+      "date": "2024-05-12",
+      "reason": "2024 Lok Sabha polling in Telangana on 2024-05-13 (polling day ±1)"
+    },
+    {
+      "venue": "visakhapatnam",
+      "date": "2024-05-12",
+      "reason": "2024 Lok Sabha polling in Andhra Pradesh on 2024-05-13 (polling day ±1)"
+    },
+    {
+      "venue": "hyderabad",
+      "date": "2024-05-13",
+      "reason": "2024 Lok Sabha polling in Telangana on 2024-05-13 (polling day ±1)"
+    },
+    {
+      "venue": "visakhapatnam",
+      "date": "2024-05-13",
+      "reason": "2024 Lok Sabha polling in Andhra Pradesh on 2024-05-13 (polling day ±1)"
+    },
+    {
+      "venue": "hyderabad",
+      "date": "2024-05-14",
+      "reason": "2024 Lok Sabha polling in Telangana on 2024-05-13 (polling day ±1)"
+    },
+    {
+      "venue": "visakhapatnam",
+      "date": "2024-05-14",
+      "reason": "2024 Lok Sabha polling in Andhra Pradesh on 2024-05-13 (polling day ±1)"
+    },
+    {
+      "venue": "brabourne",
+      "date": "2024-05-19",
+      "reason": "2024 Lok Sabha polling in Maharashtra on 2024-05-20 (polling day ±1)"
+    },
+    {
+      "venue": "dypatil",
+      "date": "2024-05-19",
+      "reason": "2024 Lok Sabha polling in Maharashtra on 2024-05-20 (polling day ±1)"
+    },
+    {
+      "venue": "lucknow",
+      "date": "2024-05-19",
+      "reason": "2024 Lok Sabha polling in Uttar Pradesh on 2024-05-20 (polling day ±1)"
+    },
+    {
+      "venue": "wankhede",
+      "date": "2024-05-19",
+      "reason": "2024 Lok Sabha polling in Maharashtra on 2024-05-20 (polling day ±1)"
+    },
+    {
+      "venue": "brabourne",
+      "date": "2024-05-20",
+      "reason": "2024 Lok Sabha polling in Maharashtra on 2024-05-20 (polling day ±1)"
+    },
+    {
+      "venue": "dypatil",
+      "date": "2024-05-20",
+      "reason": "2024 Lok Sabha polling in Maharashtra on 2024-05-20 (polling day ±1)"
+    },
+    {
+      "venue": "lucknow",
+      "date": "2024-05-20",
+      "reason": "2024 Lok Sabha polling in Uttar Pradesh on 2024-05-20 (polling day ±1)"
+    },
+    {
+      "venue": "wankhede",
+      "date": "2024-05-20",
+      "reason": "2024 Lok Sabha polling in Maharashtra on 2024-05-20 (polling day ±1)"
+    },
+    {
+      "venue": "brabourne",
+      "date": "2024-05-21",
+      "reason": "2024 Lok Sabha polling in Maharashtra on 2024-05-20 (polling day ±1)"
+    },
+    {
+      "venue": "dypatil",
+      "date": "2024-05-21",
+      "reason": "2024 Lok Sabha polling in Maharashtra on 2024-05-20 (polling day ±1)"
+    },
+    {
+      "venue": "lucknow",
+      "date": "2024-05-21",
+      "reason": "2024 Lok Sabha polling in Uttar Pradesh on 2024-05-20 (polling day ±1)"
+    },
+    {
+      "venue": "wankhede",
+      "date": "2024-05-21",
+      "reason": "2024 Lok Sabha polling in Maharashtra on 2024-05-20 (polling day ±1)"
+    },
+    {
+      "venue": "delhi",
+      "date": "2024-05-24",
+      "reason": "2024 Lok Sabha polling in Delhi on 2024-05-25 (polling day ±1)"
+    },
+    {
+      "venue": "delhi",
+      "date": "2024-05-25",
+      "reason": "2024 Lok Sabha polling in Delhi on 2024-05-25 (polling day ±1)"
+    },
+    {
+      "venue": "delhi",
+      "date": "2024-05-26",
+      "reason": "2024 Lok Sabha polling in Delhi on 2024-05-25 (polling day ±1)"
+    }
+  ]
+}

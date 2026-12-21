@@ -1,0 +1,9 @@
+node_modules/
+.cache/
+dist/
+coverage/
+.env
+*.log
+.DS_Store
+
+docs/demo.webm

@@ -1,0 +1,573 @@
+/* PitchMiles: plain CSS with custom properties. Chart and travel-mode colours are the validated reference palette.
+ * Look: a floodlit cricket scoreboard. Night-turf band, condensed stadium type for headings and figures,
+ * amber numerals only on the Overview scoreboard. */
+@font-face {
+  font-family: "Big Shoulders Display";
+  src: url("/fonts/big-shoulders-display.woff2") format("woff2");
+  font-weight: 500 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("/fonts/public-sans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --display: "Big Shoulders Display", "Arial Narrow", sans-serif;
+  --turf: #0c3b2e;
+  --turf-line: #1d5a47;
+  --amber: #ffc845;
+  --on-turf: #e9f1ec;
+  --surface-0: #eef2ee;
+  --surface-1: #ffffff;
+  --border: #d6ded8;
+  --grid: #e6ece7;
+  --text-primary: #14211c;
+  --text-secondary: #56645d;
+  --accent: #0c3b2e;
+  --accent-soft: #dcebe2;
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --series-3: #00b894;
+  --mode-coach: #257de0;
+  --mode-charter: #f47230;
+  --mode-rail: #00b894;
+  --critical: #c62828;
+  --critical-soft: #fdecea;
+  --warning-soft: #fff4d6;
+  --radius: 6px;
+  font-family: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--text-primary);
+  background: var(--surface-0);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --turf: #082a20;
+    --turf-line: #174a3a;
+    --surface-0: #0e1713;
+    --surface-1: #15211c;
+    --border: #26362f;
+    --grid: #1f2c26;
+    --text-primary: #e8eeea;
+    --text-secondary: #9aaba2;
+    --accent: #8fd3b0;
+    --accent-soft: #173428;
+    --series-1: #338ced;
+    --series-2: #e76624;
+    --series-3: #00a888;
+    --mode-coach: #338ced;
+    --mode-charter: #e76624;
+    --mode-rail: #00a888;
+    --critical: #ef6c6c;
+    --critical-soft: #3a1c1c;
+    --warning-soft: #3a3115;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+a {
+  color: inherit;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--display);
+  line-height: 1.05;
+  margin: 0 0 0.5rem;
+  letter-spacing: 0.005em;
+}
+h1 {
+  font-size: 2.6rem;
+  font-weight: 800;
+}
+h2 {
+  font-size: 1.55rem;
+  font-weight: 750;
+}
+h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+p {
+  margin: 0 0 0.75rem;
+  max-width: 78ch;
+}
+.muted {
+  color: var(--text-secondary);
+}
+.small {
+  font-size: 0.85rem;
+}
+.num {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+/* Layout: a night-turf band; the active tab is cut out in the page colour, so it joins the page below. */
+.header {
+  background: var(--turf);
+  color: var(--on-turf);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.header-inner,
+.main,
+.footer {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+.header-inner {
+  display: flex;
+  align-items: stretch;
+  gap: 2.5rem;
+  height: 60px;
+}
+.brand {
+  font-family: var(--display);
+  font-size: 1.6rem;
+  font-weight: 800;
+  text-decoration: none;
+  display: flex;
+  gap: 0.55rem;
+  align-items: center;
+  color: #fff;
+}
+.brand img {
+  width: 26px;
+  height: 26px;
+}
+.nav {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.2rem;
+}
+.nav a {
+  text-decoration: none;
+  padding: 0.5rem 1rem 0.6rem;
+  border-radius: var(--radius) var(--radius) 0 0;
+  color: rgb(233 241 236 / 72%);
+  font-weight: 600;
+}
+.nav a:hover {
+  color: #fff;
+}
+.nav a.active {
+  background: var(--surface-0);
+  color: var(--text-primary);
+}
+.header :focus-visible {
+  outline-color: var(--amber);
+}
+.main {
+  padding-top: 1.75rem;
+  padding-bottom: 3rem;
+  display: grid;
+  gap: 1.25rem;
+}
+.footer {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+  border-top: 1px solid var(--border);
+}
+.page-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: end;
+  gap: 1rem;
+}
+
+/* Panels are flat: one line, no shadow. */
+.card {
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.4rem;
+  min-width: 0;
+}
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 1.25rem;
+}
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0.75rem;
+}
+.tile {
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: 0 0 var(--radius) var(--radius);
+  padding: 0.75rem 1rem 0.85rem;
+}
+.tile .label {
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+}
+.tile .value {
+  font-family: var(--display);
+  font-size: 2.1rem;
+  font-weight: 750;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.tile .sub {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* Controls */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+.segmented {
+  display: inline-flex;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--surface-1);
+}
+.segmented button {
+  border: 0;
+  background: none;
+  padding: 0.35rem 0.7rem;
+  cursor: pointer;
+  color: var(--text-secondary);
+  font: inherit;
+}
+.segmented button + button {
+  border-left: 1px solid var(--border);
+}
+.segmented button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--surface-1);
+  font-weight: 600;
+}
+select,
+input[type="number"] {
+  font: inherit;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-1);
+  color: inherit;
+}
+label.field {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  min-width: 0;
+}
+label.field input,
+label.field select {
+  width: 100%;
+}
+label.check {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  font-size: 0.9rem;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.75rem 1rem;
+  align-items: end;
+}
+.btn {
+  font: inherit;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--surface-1);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn.secondary {
+  background: none;
+  color: var(--accent);
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.field-error {
+  color: var(--critical);
+  font-size: 0.8rem;
+}
+
+/* Tables */
+.table-wrap {
+  overflow-x: auto;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.88rem;
+}
+th,
+td {
+  padding: 0.4rem 0.6rem;
+  border-bottom: 1px solid var(--grid);
+  text-align: left;
+  white-space: nowrap;
+}
+th {
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+tbody tr:hover {
+  background: var(--surface-0);
+}
+td.rank {
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.rank-1 {
+  background: var(--critical-soft);
+  font-weight: 650;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+}
+.swatch {
+  display: inline-block;
+  width: 18px;
+  height: 0;
+  border-top: 3px solid;
+  vertical-align: middle;
+}
+.swatch.dashed {
+  border-top-style: dashed;
+}
+.swatch.dotted {
+  border-top-style: dotted;
+}
+.flag {
+  font-size: 0.75rem;
+  background: var(--warning-soft);
+  padding: 0.1rem 0.4rem;
+  border-radius: 6px;
+}
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* States */
+.notice {
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius);
+  background: var(--warning-soft);
+}
+.error {
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius);
+  background: var(--critical-soft);
+  color: var(--critical);
+}
+.progress {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--grid);
+  overflow: hidden;
+}
+.progress > div {
+  height: 100%;
+  background: var(--series-1);
+  transition: width 0.4s;
+}
+.map {
+  height: 440px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.map .leaflet-container {
+  background: var(--surface-1);
+}
+.chart-tooltip {
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.5rem 0.7rem;
+  font-size: 0.82rem;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 12%);
+}
+.chart-tooltip .t {
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+@media (max-width: 640px) {
+  .header-inner {
+    gap: 0.75rem;
+    overflow-x: auto;
+  }
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.worse {
+  color: var(--critical);
+  font-weight: 600;
+}
+
+.flag.short-rest {
+  background: var(--critical-soft);
+  margin-right: 0.35rem;
+}
+
+/* The Overview scoreboard: the one bold element. */
+.scoreboard {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 1.5rem 2.5rem;
+  padding: 1.5rem 1.75rem;
+  border-radius: var(--radius);
+  background: var(--turf);
+  color: var(--on-turf);
+  border: 1px solid var(--turf-line);
+}
+.score-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--turf-line);
+}
+.score-row .name {
+  font-weight: 600;
+}
+.score {
+  font-family: var(--display);
+  font-size: 2.6rem;
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: rgb(233 241 236 / 70%);
+}
+.score-row.win .score {
+  font-size: 3.6rem;
+  color: var(--amber);
+}
+.score-result {
+  font-family: var(--display);
+  font-size: 1.7rem;
+  font-weight: 750;
+  margin: 0.8rem 0 0;
+  color: #fff;
+}
+.scoreboard-notes {
+  align-self: center;
+}
+.scoreboard-notes p {
+  color: rgb(233 241 236 / 80%);
+}
+.scoreboard-notes ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.5rem;
+}
+.scoreboard-notes li {
+  padding-left: 0.9rem;
+  border-left: 3px solid var(--amber);
+}
+.scoreboard-notes b {
+  color: #fff;
+}
+@media (max-width: 760px) {
+  .scoreboard {
+    grid-template-columns: 1fr;
+  }
+  .score-row.win .score {
+    font-size: 2.8rem;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+}
+
+/* Cricket ball: spins while loading, rolls along the optimiser's progress bar. */
+.ball {
+  width: 1.1em;
+  height: 1.1em;
+  vertical-align: -0.2em;
+}
+.ball.spin {
+  animation: ball-spin 0.9s linear infinite;
+}
+.loading {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.progress-track {
+  position: relative;
+  padding: 7px 0;
+}
+.ball.roll {
+  position: absolute;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  margin: -10px 0 0 -10px;
+  transition: left 0.4s linear;
+  animation: ball-spin 0.7s linear infinite;
+}
+@keyframes ball-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ball.spin,
+  .ball.roll {
+    animation: none;
+    transition: none;
+  }
+  .progress > div {
+    transition: none;
+  }
+}

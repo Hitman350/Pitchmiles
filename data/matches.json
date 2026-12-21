@@ -1,0 +1,7051 @@
+[
+ {
+  "id": "2022-01",
+  "season": 2022,
+  "date": "2022-03-26",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "CSK",
+   "KKR"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 1,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304047"
+ },
+ {
+  "id": "2022-02",
+  "season": 2022,
+  "date": "2022-03-27",
+  "slot": "15:30",
+  "venue": "brabourne",
+  "teams": [
+   "MI",
+   "DC"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 2,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304048"
+ },
+ {
+  "id": "2022-03",
+  "season": 2022,
+  "date": "2022-03-27",
+  "slot": "19:30",
+  "venue": "dypatil",
+  "teams": [
+   "RCB",
+   "PBKS"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 3,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304049"
+ },
+ {
+  "id": "2022-04",
+  "season": 2022,
+  "date": "2022-03-28",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "LSG",
+   "GT"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 4,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304050"
+ },
+ {
+  "id": "2022-05",
+  "season": 2022,
+  "date": "2022-03-29",
+  "slot": "19:30",
+  "venue": "mca_pune",
+  "teams": [
+   "RR",
+   "SRH"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 5,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304051"
+ },
+ {
+  "id": "2022-06",
+  "season": 2022,
+  "date": "2022-03-30",
+  "slot": "19:30",
+  "venue": "dypatil",
+  "teams": [
+   "KKR",
+   "RCB"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 6,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304052"
+ },
+ {
+  "id": "2022-07",
+  "season": 2022,
+  "date": "2022-03-31",
+  "slot": "19:30",
+  "venue": "brabourne",
+  "teams": [
+   "CSK",
+   "LSG"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 7,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304053"
+ },
+ {
+  "id": "2022-08",
+  "season": 2022,
+  "date": "2022-04-01",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "PBKS",
+   "KKR"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 8,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304054"
+ },
+ {
+  "id": "2022-09",
+  "season": 2022,
+  "date": "2022-04-02",
+  "slot": "15:30",
+  "venue": "dypatil",
+  "teams": [
+   "RR",
+   "MI"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 9,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304055"
+ },
+ {
+  "id": "2022-10",
+  "season": 2022,
+  "date": "2022-04-02",
+  "slot": "19:30",
+  "venue": "mca_pune",
+  "teams": [
+   "GT",
+   "DC"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 10,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304056"
+ },
+ {
+  "id": "2022-11",
+  "season": 2022,
+  "date": "2022-04-03",
+  "slot": "19:30",
+  "venue": "brabourne",
+  "teams": [
+   "PBKS",
+   "CSK"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 11,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304057"
+ },
+ {
+  "id": "2022-12",
+  "season": 2022,
+  "date": "2022-04-04",
+  "slot": "19:30",
+  "venue": "dypatil",
+  "teams": [
+   "LSG",
+   "SRH"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 12,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304058"
+ },
+ {
+  "id": "2022-13",
+  "season": 2022,
+  "date": "2022-04-05",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "RR",
+   "RCB"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 13,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304059"
+ },
+ {
+  "id": "2022-14",
+  "season": 2022,
+  "date": "2022-04-06",
+  "slot": "19:30",
+  "venue": "mca_pune",
+  "teams": [
+   "MI",
+   "KKR"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 14,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304060"
+ },
+ {
+  "id": "2022-15",
+  "season": 2022,
+  "date": "2022-04-07",
+  "slot": "19:30",
+  "venue": "dypatil",
+  "teams": [
+   "DC",
+   "LSG"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 15,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304061"
+ },
+ {
+  "id": "2022-16",
+  "season": 2022,
+  "date": "2022-04-08",
+  "slot": "19:30",
+  "venue": "brabourne",
+  "teams": [
+   "PBKS",
+   "GT"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 16,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304062"
+ },
+ {
+  "id": "2022-17",
+  "season": 2022,
+  "date": "2022-04-09",
+  "slot": "15:30",
+  "venue": "dypatil",
+  "teams": [
+   "CSK",
+   "SRH"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 17,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304063"
+ },
+ {
+  "id": "2022-18",
+  "season": 2022,
+  "date": "2022-04-09",
+  "slot": "19:30",
+  "venue": "mca_pune",
+  "teams": [
+   "MI",
+   "RCB"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 18,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304064"
+ },
+ {
+  "id": "2022-19",
+  "season": 2022,
+  "date": "2022-04-10",
+  "slot": "15:30",
+  "venue": "brabourne",
+  "teams": [
+   "DC",
+   "KKR"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 19,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304065"
+ },
+ {
+  "id": "2022-20",
+  "season": 2022,
+  "date": "2022-04-10",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "RR",
+   "LSG"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 20,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304066"
+ },
+ {
+  "id": "2022-21",
+  "season": 2022,
+  "date": "2022-04-11",
+  "slot": "19:30",
+  "venue": "dypatil",
+  "teams": [
+   "GT",
+   "SRH"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 21,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304067"
+ },
+ {
+  "id": "2022-22",
+  "season": 2022,
+  "date": "2022-04-12",
+  "slot": "19:30",
+  "venue": "dypatil",
+  "teams": [
+   "CSK",
+   "RCB"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 22,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304068"
+ },
+ {
+  "id": "2022-23",
+  "season": 2022,
+  "date": "2022-04-13",
+  "slot": "19:30",
+  "venue": "mca_pune",
+  "teams": [
+   "PBKS",
+   "MI"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 23,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304069"
+ },
+ {
+  "id": "2022-24",
+  "season": 2022,
+  "date": "2022-04-14",
+  "slot": "19:30",
+  "venue": "dypatil",
+  "teams": [
+   "GT",
+   "RR"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 24,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304070"
+ },
+ {
+  "id": "2022-25",
+  "season": 2022,
+  "date": "2022-04-15",
+  "slot": "19:30",
+  "venue": "brabourne",
+  "teams": [
+   "KKR",
+   "SRH"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 25,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304071"
+ },
+ {
+  "id": "2022-26",
+  "season": 2022,
+  "date": "2022-04-16",
+  "slot": "15:30",
+  "venue": "brabourne",
+  "teams": [
+   "LSG",
+   "MI"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 26,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304072"
+ },
+ {
+  "id": "2022-27",
+  "season": 2022,
+  "date": "2022-04-16",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "RCB",
+   "DC"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 27,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304073"
+ },
+ {
+  "id": "2022-28",
+  "season": 2022,
+  "date": "2022-04-17",
+  "slot": "15:30",
+  "venue": "dypatil",
+  "teams": [
+   "PBKS",
+   "SRH"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 28,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304074"
+ },
+ {
+  "id": "2022-29",
+  "season": 2022,
+  "date": "2022-04-17",
+  "slot": "19:30",
+  "venue": "mca_pune",
+  "teams": [
+   "CSK",
+   "GT"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 29,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304075"
+ },
+ {
+  "id": "2022-30",
+  "season": 2022,
+  "date": "2022-04-18",
+  "slot": "19:30",
+  "venue": "brabourne",
+  "teams": [
+   "RR",
+   "KKR"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 30,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304076"
+ },
+ {
+  "id": "2022-31",
+  "season": 2022,
+  "date": "2022-04-19",
+  "slot": "19:30",
+  "venue": "dypatil",
+  "teams": [
+   "RCB",
+   "LSG"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 31,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304077"
+ },
+ {
+  "id": "2022-32",
+  "season": 2022,
+  "date": "2022-04-20",
+  "slot": "19:30",
+  "venue": "brabourne",
+  "teams": [
+   "PBKS",
+   "DC"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 32,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304078"
+ },
+ {
+  "id": "2022-33",
+  "season": 2022,
+  "date": "2022-04-21",
+  "slot": "19:30",
+  "venue": "dypatil",
+  "teams": [
+   "MI",
+   "CSK"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 33,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304079"
+ },
+ {
+  "id": "2022-34",
+  "season": 2022,
+  "date": "2022-04-22",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "RR",
+   "DC"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 34,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304080"
+ },
+ {
+  "id": "2022-35",
+  "season": 2022,
+  "date": "2022-04-23",
+  "slot": "15:30",
+  "venue": "dypatil",
+  "teams": [
+   "GT",
+   "KKR"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 35,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304081"
+ },
+ {
+  "id": "2022-36",
+  "season": 2022,
+  "date": "2022-04-23",
+  "slot": "19:30",
+  "venue": "brabourne",
+  "teams": [
+   "RCB",
+   "SRH"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 36,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304082"
+ },
+ {
+  "id": "2022-37",
+  "season": 2022,
+  "date": "2022-04-24",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "LSG",
+   "MI"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 37,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304083"
+ },
+ {
+  "id": "2022-38",
+  "season": 2022,
+  "date": "2022-04-25",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "PBKS",
+   "CSK"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 38,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304084"
+ },
+ {
+  "id": "2022-39",
+  "season": 2022,
+  "date": "2022-04-26",
+  "slot": "19:30",
+  "venue": "mca_pune",
+  "teams": [
+   "RR",
+   "RCB"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 39,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304085"
+ },
+ {
+  "id": "2022-40",
+  "season": 2022,
+  "date": "2022-04-27",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "SRH",
+   "GT"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 40,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304086"
+ },
+ {
+  "id": "2022-41",
+  "season": 2022,
+  "date": "2022-04-28",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "KKR",
+   "DC"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 41,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304087"
+ },
+ {
+  "id": "2022-42",
+  "season": 2022,
+  "date": "2022-04-29",
+  "slot": "19:30",
+  "venue": "mca_pune",
+  "teams": [
+   "LSG",
+   "PBKS"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 42,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304088"
+ },
+ {
+  "id": "2022-43",
+  "season": 2022,
+  "date": "2022-04-30",
+  "slot": "15:30",
+  "venue": "brabourne",
+  "teams": [
+   "RCB",
+   "GT"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 43,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304089"
+ },
+ {
+  "id": "2022-44",
+  "season": 2022,
+  "date": "2022-04-30",
+  "slot": "19:30",
+  "venue": "dypatil",
+  "teams": [
+   "RR",
+   "MI"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 44,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304090"
+ },
+ {
+  "id": "2022-45",
+  "season": 2022,
+  "date": "2022-05-01",
+  "slot": "15:30",
+  "venue": "wankhede",
+  "teams": [
+   "LSG",
+   "DC"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 45,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304091"
+ },
+ {
+  "id": "2022-46",
+  "season": 2022,
+  "date": "2022-05-01",
+  "slot": "19:30",
+  "venue": "mca_pune",
+  "teams": [
+   "CSK",
+   "SRH"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 46,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304092"
+ },
+ {
+  "id": "2022-47",
+  "season": 2022,
+  "date": "2022-05-02",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "RR",
+   "KKR"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 47,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304093"
+ },
+ {
+  "id": "2022-48",
+  "season": 2022,
+  "date": "2022-05-03",
+  "slot": "19:30",
+  "venue": "dypatil",
+  "teams": [
+   "GT",
+   "PBKS"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 48,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304094"
+ },
+ {
+  "id": "2022-49",
+  "season": 2022,
+  "date": "2022-05-04",
+  "slot": "19:30",
+  "venue": "mca_pune",
+  "teams": [
+   "RCB",
+   "CSK"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 49,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304095"
+ },
+ {
+  "id": "2022-50",
+  "season": 2022,
+  "date": "2022-05-05",
+  "slot": "19:30",
+  "venue": "brabourne",
+  "teams": [
+   "DC",
+   "SRH"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 50,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304096"
+ },
+ {
+  "id": "2022-51",
+  "season": 2022,
+  "date": "2022-05-06",
+  "slot": "19:30",
+  "venue": "brabourne",
+  "teams": [
+   "MI",
+   "GT"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 51,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304097"
+ },
+ {
+  "id": "2022-52",
+  "season": 2022,
+  "date": "2022-05-07",
+  "slot": "15:30",
+  "venue": "wankhede",
+  "teams": [
+   "PBKS",
+   "RR"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 52,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304098"
+ },
+ {
+  "id": "2022-53",
+  "season": 2022,
+  "date": "2022-05-07",
+  "slot": "19:30",
+  "venue": "mca_pune",
+  "teams": [
+   "LSG",
+   "KKR"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 53,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304099"
+ },
+ {
+  "id": "2022-54",
+  "season": 2022,
+  "date": "2022-05-08",
+  "slot": "15:30",
+  "venue": "wankhede",
+  "teams": [
+   "RCB",
+   "SRH"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 54,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304100"
+ },
+ {
+  "id": "2022-55",
+  "season": 2022,
+  "date": "2022-05-08",
+  "slot": "19:30",
+  "venue": "dypatil",
+  "teams": [
+   "CSK",
+   "DC"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 55,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304101"
+ },
+ {
+  "id": "2022-56",
+  "season": 2022,
+  "date": "2022-05-09",
+  "slot": "19:30",
+  "venue": "dypatil",
+  "teams": [
+   "KKR",
+   "MI"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 56,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304102"
+ },
+ {
+  "id": "2022-57",
+  "season": 2022,
+  "date": "2022-05-10",
+  "slot": "19:30",
+  "venue": "mca_pune",
+  "teams": [
+   "GT",
+   "LSG"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 57,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304103"
+ },
+ {
+  "id": "2022-58",
+  "season": 2022,
+  "date": "2022-05-11",
+  "slot": "19:30",
+  "venue": "dypatil",
+  "teams": [
+   "RR",
+   "DC"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 58,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304104"
+ },
+ {
+  "id": "2022-59",
+  "season": 2022,
+  "date": "2022-05-12",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "CSK",
+   "MI"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 59,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304105"
+ },
+ {
+  "id": "2022-60",
+  "season": 2022,
+  "date": "2022-05-13",
+  "slot": "19:30",
+  "venue": "brabourne",
+  "teams": [
+   "PBKS",
+   "RCB"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 60,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304106"
+ },
+ {
+  "id": "2022-61",
+  "season": 2022,
+  "date": "2022-05-14",
+  "slot": "19:30",
+  "venue": "mca_pune",
+  "teams": [
+   "KKR",
+   "SRH"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 61,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304107"
+ },
+ {
+  "id": "2022-62",
+  "season": 2022,
+  "date": "2022-05-15",
+  "slot": "15:30",
+  "venue": "wankhede",
+  "teams": [
+   "CSK",
+   "GT"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 62,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304108"
+ },
+ {
+  "id": "2022-63",
+  "season": 2022,
+  "date": "2022-05-15",
+  "slot": "19:30",
+  "venue": "brabourne",
+  "teams": [
+   "RR",
+   "LSG"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 63,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304109"
+ },
+ {
+  "id": "2022-64",
+  "season": 2022,
+  "date": "2022-05-16",
+  "slot": "19:30",
+  "venue": "dypatil",
+  "teams": [
+   "DC",
+   "PBKS"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 64,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304110"
+ },
+ {
+  "id": "2022-65",
+  "season": 2022,
+  "date": "2022-05-17",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "SRH",
+   "MI"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 65,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304111"
+ },
+ {
+  "id": "2022-66",
+  "season": 2022,
+  "date": "2022-05-18",
+  "slot": "19:30",
+  "venue": "dypatil",
+  "teams": [
+   "LSG",
+   "KKR"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 66,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304112"
+ },
+ {
+  "id": "2022-67",
+  "season": 2022,
+  "date": "2022-05-19",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "GT",
+   "RCB"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 67,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304113"
+ },
+ {
+  "id": "2022-68",
+  "season": 2022,
+  "date": "2022-05-20",
+  "slot": "19:30",
+  "venue": "brabourne",
+  "teams": [
+   "CSK",
+   "RR"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 68,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304114"
+ },
+ {
+  "id": "2022-69",
+  "season": 2022,
+  "date": "2022-05-21",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "DC",
+   "MI"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 69,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304115"
+ },
+ {
+  "id": "2022-70",
+  "season": 2022,
+  "date": "2022-05-22",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "SRH",
+   "PBKS"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 70,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1304116"
+ },
+ {
+  "id": "2022-71",
+  "season": 2022,
+  "date": "2022-05-24",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "RR",
+   "GT"
+  ],
+  "homeTeam": null,
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Qualifier 1",
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1312197"
+ },
+ {
+  "id": "2022-72",
+  "season": 2022,
+  "date": "2022-05-25",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "RCB",
+   "LSG"
+  ],
+  "homeTeam": null,
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Eliminator",
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1312198"
+ },
+ {
+  "id": "2022-73",
+  "season": 2022,
+  "date": "2022-05-27",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "RCB",
+   "RR"
+  ],
+  "homeTeam": null,
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Qualifier 2",
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1312199"
+ },
+ {
+  "id": "2022-74",
+  "season": 2022,
+  "date": "2022-05-29",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "RR",
+   "GT"
+  ],
+  "homeTeam": null,
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Final",
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1312200"
+ },
+ {
+  "id": "2023-01",
+  "season": 2023,
+  "date": "2023-03-31",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "CSK",
+   "GT"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 1,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359475"
+ },
+ {
+  "id": "2023-02",
+  "season": 2023,
+  "date": "2023-04-01",
+  "slot": "15:30",
+  "venue": "mohali",
+  "teams": [
+   "PBKS",
+   "KKR"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 2,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359476"
+ },
+ {
+  "id": "2023-03",
+  "season": 2023,
+  "date": "2023-04-01",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "LSG",
+   "DC"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 3,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359477"
+ },
+ {
+  "id": "2023-04",
+  "season": 2023,
+  "date": "2023-04-02",
+  "slot": "15:30",
+  "venue": "hyderabad",
+  "teams": [
+   "RR",
+   "SRH"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 4,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359478"
+ },
+ {
+  "id": "2023-05",
+  "season": 2023,
+  "date": "2023-04-02",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "MI",
+   "RCB"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 5,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359479"
+ },
+ {
+  "id": "2023-06",
+  "season": 2023,
+  "date": "2023-04-03",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "CSK",
+   "LSG"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 6,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359480"
+ },
+ {
+  "id": "2023-07",
+  "season": 2023,
+  "date": "2023-04-04",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "DC",
+   "GT"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 7,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359481"
+ },
+ {
+  "id": "2023-08",
+  "season": 2023,
+  "date": "2023-04-05",
+  "slot": "19:30",
+  "venue": "guwahati",
+  "teams": [
+   "PBKS",
+   "RR"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 8,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359482"
+ },
+ {
+  "id": "2023-09",
+  "season": 2023,
+  "date": "2023-04-06",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "KKR",
+   "RCB"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 9,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359483"
+ },
+ {
+  "id": "2023-10",
+  "season": 2023,
+  "date": "2023-04-07",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "SRH",
+   "LSG"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 10,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359484"
+ },
+ {
+  "id": "2023-11",
+  "season": 2023,
+  "date": "2023-04-08",
+  "slot": "15:30",
+  "venue": "guwahati",
+  "teams": [
+   "RR",
+   "DC"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 11,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359485"
+ },
+ {
+  "id": "2023-12",
+  "season": 2023,
+  "date": "2023-04-08",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "MI",
+   "CSK"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 12,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359486"
+ },
+ {
+  "id": "2023-13",
+  "season": 2023,
+  "date": "2023-04-09",
+  "slot": "15:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "KKR"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 13,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359487"
+ },
+ {
+  "id": "2023-14",
+  "season": 2023,
+  "date": "2023-04-09",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "PBKS",
+   "SRH"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 14,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359488"
+ },
+ {
+  "id": "2023-15",
+  "season": 2023,
+  "date": "2023-04-10",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "RCB",
+   "LSG"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 15,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359489"
+ },
+ {
+  "id": "2023-16",
+  "season": 2023,
+  "date": "2023-04-11",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "DC",
+   "MI"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 16,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359490"
+ },
+ {
+  "id": "2023-17",
+  "season": 2023,
+  "date": "2023-04-12",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "RR",
+   "CSK"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 17,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359491"
+ },
+ {
+  "id": "2023-18",
+  "season": 2023,
+  "date": "2023-04-13",
+  "slot": "19:30",
+  "venue": "mohali",
+  "teams": [
+   "PBKS",
+   "GT"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 18,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359492"
+ },
+ {
+  "id": "2023-19",
+  "season": 2023,
+  "date": "2023-04-14",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "SRH",
+   "KKR"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 19,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359493"
+ },
+ {
+  "id": "2023-20",
+  "season": 2023,
+  "date": "2023-04-15",
+  "slot": "15:30",
+  "venue": "bengaluru",
+  "teams": [
+   "RCB",
+   "DC"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 20,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359494"
+ },
+ {
+  "id": "2023-21",
+  "season": 2023,
+  "date": "2023-04-15",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "LSG",
+   "PBKS"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 21,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359495"
+ },
+ {
+  "id": "2023-22",
+  "season": 2023,
+  "date": "2023-04-16",
+  "slot": "15:30",
+  "venue": "wankhede",
+  "teams": [
+   "KKR",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 22,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359496"
+ },
+ {
+  "id": "2023-23",
+  "season": 2023,
+  "date": "2023-04-16",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "RR"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 23,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359497"
+ },
+ {
+  "id": "2023-24",
+  "season": 2023,
+  "date": "2023-04-17",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "CSK",
+   "RCB"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 24,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359498"
+ },
+ {
+  "id": "2023-25",
+  "season": 2023,
+  "date": "2023-04-18",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "MI",
+   "SRH"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 25,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359499"
+ },
+ {
+  "id": "2023-26",
+  "season": 2023,
+  "date": "2023-04-19",
+  "slot": "19:30",
+  "venue": "jaipur",
+  "teams": [
+   "LSG",
+   "RR"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 26,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359500"
+ },
+ {
+  "id": "2023-27",
+  "season": 2023,
+  "date": "2023-04-20",
+  "slot": "15:30",
+  "venue": "mohali",
+  "teams": [
+   "RCB",
+   "PBKS"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 27,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359501"
+ },
+ {
+  "id": "2023-28",
+  "season": 2023,
+  "date": "2023-04-20",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "KKR",
+   "DC"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 28,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359502"
+ },
+ {
+  "id": "2023-29",
+  "season": 2023,
+  "date": "2023-04-21",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "SRH",
+   "CSK"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 29,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359503"
+ },
+ {
+  "id": "2023-30",
+  "season": 2023,
+  "date": "2023-04-22",
+  "slot": "15:30",
+  "venue": "lucknow",
+  "teams": [
+   "GT",
+   "LSG"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 30,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359504"
+ },
+ {
+  "id": "2023-31",
+  "season": 2023,
+  "date": "2023-04-22",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "PBKS",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 31,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359505"
+ },
+ {
+  "id": "2023-32",
+  "season": 2023,
+  "date": "2023-04-23",
+  "slot": "15:30",
+  "venue": "bengaluru",
+  "teams": [
+   "RCB",
+   "RR"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 32,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359506"
+ },
+ {
+  "id": "2023-33",
+  "season": 2023,
+  "date": "2023-04-23",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "CSK",
+   "KKR"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 33,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359507"
+ },
+ {
+  "id": "2023-34",
+  "season": 2023,
+  "date": "2023-04-24",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "DC",
+   "SRH"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 34,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359508"
+ },
+ {
+  "id": "2023-35",
+  "season": 2023,
+  "date": "2023-04-25",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "MI"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 35,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359509"
+ },
+ {
+  "id": "2023-36",
+  "season": 2023,
+  "date": "2023-04-26",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "KKR",
+   "RCB"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 36,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359510"
+ },
+ {
+  "id": "2023-37",
+  "season": 2023,
+  "date": "2023-04-27",
+  "slot": "19:30",
+  "venue": "jaipur",
+  "teams": [
+   "RR",
+   "CSK"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 37,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359511"
+ },
+ {
+  "id": "2023-38",
+  "season": 2023,
+  "date": "2023-04-28",
+  "slot": "19:30",
+  "venue": "mohali",
+  "teams": [
+   "LSG",
+   "PBKS"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 38,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359512"
+ },
+ {
+  "id": "2023-39",
+  "season": 2023,
+  "date": "2023-04-29",
+  "slot": "15:30",
+  "venue": "kolkata",
+  "teams": [
+   "KKR",
+   "GT"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 39,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359513"
+ },
+ {
+  "id": "2023-40",
+  "season": 2023,
+  "date": "2023-04-29",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "SRH",
+   "DC"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 40,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359514"
+ },
+ {
+  "id": "2023-41",
+  "season": 2023,
+  "date": "2023-04-30",
+  "slot": "15:30",
+  "venue": "chennai",
+  "teams": [
+   "CSK",
+   "PBKS"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 41,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359515"
+ },
+ {
+  "id": "2023-42",
+  "season": 2023,
+  "date": "2023-04-30",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "RR",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 42,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359516"
+ },
+ {
+  "id": "2023-43",
+  "season": 2023,
+  "date": "2023-05-01",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "RCB",
+   "LSG"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 43,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359517"
+ },
+ {
+  "id": "2023-44",
+  "season": 2023,
+  "date": "2023-05-02",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "DC",
+   "GT"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 44,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359518"
+ },
+ {
+  "id": "2023-45",
+  "season": 2023,
+  "date": "2023-05-03",
+  "slot": "15:30",
+  "venue": "lucknow",
+  "teams": [
+   "LSG",
+   "CSK"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 45,
+  "playoffStage": null,
+  "winner": null,
+  "resultType": "no result",
+  "source": "cricsheet",
+  "cricsheetId": "1359519"
+ },
+ {
+  "id": "2023-46",
+  "season": 2023,
+  "date": "2023-05-03",
+  "slot": "19:30",
+  "venue": "mohali",
+  "teams": [
+   "PBKS",
+   "MI"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 46,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359520"
+ },
+ {
+  "id": "2023-47",
+  "season": 2023,
+  "date": "2023-05-04",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "KKR",
+   "SRH"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 47,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359521"
+ },
+ {
+  "id": "2023-48",
+  "season": 2023,
+  "date": "2023-05-05",
+  "slot": "19:30",
+  "venue": "jaipur",
+  "teams": [
+   "RR",
+   "GT"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 48,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359522"
+ },
+ {
+  "id": "2023-49",
+  "season": 2023,
+  "date": "2023-05-06",
+  "slot": "15:30",
+  "venue": "chennai",
+  "teams": [
+   "MI",
+   "CSK"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 49,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359523"
+ },
+ {
+  "id": "2023-50",
+  "season": 2023,
+  "date": "2023-05-06",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "RCB",
+   "DC"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 50,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359524"
+ },
+ {
+  "id": "2023-51",
+  "season": 2023,
+  "date": "2023-05-07",
+  "slot": "15:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "LSG"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 51,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359525"
+ },
+ {
+  "id": "2023-52",
+  "season": 2023,
+  "date": "2023-05-07",
+  "slot": "19:30",
+  "venue": "jaipur",
+  "teams": [
+   "RR",
+   "SRH"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 52,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359526"
+ },
+ {
+  "id": "2023-53",
+  "season": 2023,
+  "date": "2023-05-08",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "PBKS",
+   "KKR"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 53,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359527"
+ },
+ {
+  "id": "2023-54",
+  "season": 2023,
+  "date": "2023-05-09",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "RCB",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 54,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359528"
+ },
+ {
+  "id": "2023-55",
+  "season": 2023,
+  "date": "2023-05-10",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "CSK",
+   "DC"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 55,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359529"
+ },
+ {
+  "id": "2023-56",
+  "season": 2023,
+  "date": "2023-05-11",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "KKR",
+   "RR"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 56,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359530"
+ },
+ {
+  "id": "2023-57",
+  "season": 2023,
+  "date": "2023-05-12",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "MI",
+   "GT"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 57,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359531"
+ },
+ {
+  "id": "2023-58",
+  "season": 2023,
+  "date": "2023-05-13",
+  "slot": "15:30",
+  "venue": "hyderabad",
+  "teams": [
+   "SRH",
+   "LSG"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 58,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359532"
+ },
+ {
+  "id": "2023-59",
+  "season": 2023,
+  "date": "2023-05-13",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "PBKS",
+   "DC"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 59,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359533"
+ },
+ {
+  "id": "2023-60",
+  "season": 2023,
+  "date": "2023-05-14",
+  "slot": "15:30",
+  "venue": "jaipur",
+  "teams": [
+   "RCB",
+   "RR"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 60,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359534"
+ },
+ {
+  "id": "2023-61",
+  "season": 2023,
+  "date": "2023-05-14",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "CSK",
+   "KKR"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 61,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359535"
+ },
+ {
+  "id": "2023-62",
+  "season": 2023,
+  "date": "2023-05-15",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "SRH"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 62,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359536"
+ },
+ {
+  "id": "2023-63",
+  "season": 2023,
+  "date": "2023-05-16",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "LSG",
+   "MI"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 63,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359537"
+ },
+ {
+  "id": "2023-64",
+  "season": 2023,
+  "date": "2023-05-17",
+  "slot": "19:30",
+  "venue": "dharamsala",
+  "teams": [
+   "DC",
+   "PBKS"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 64,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359538"
+ },
+ {
+  "id": "2023-65",
+  "season": 2023,
+  "date": "2023-05-18",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "SRH",
+   "RCB"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 65,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359539"
+ },
+ {
+  "id": "2023-66",
+  "season": 2023,
+  "date": "2023-05-19",
+  "slot": "19:30",
+  "venue": "dharamsala",
+  "teams": [
+   "PBKS",
+   "RR"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 66,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359540"
+ },
+ {
+  "id": "2023-67",
+  "season": 2023,
+  "date": "2023-05-20",
+  "slot": "15:30",
+  "venue": "delhi",
+  "teams": [
+   "CSK",
+   "DC"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 67,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359541"
+ },
+ {
+  "id": "2023-68",
+  "season": 2023,
+  "date": "2023-05-20",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "LSG",
+   "KKR"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 68,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359542"
+ },
+ {
+  "id": "2023-69",
+  "season": 2023,
+  "date": "2023-05-21",
+  "slot": "15:30",
+  "venue": "wankhede",
+  "teams": [
+   "SRH",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 69,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359543"
+ },
+ {
+  "id": "2023-70",
+  "season": 2023,
+  "date": "2023-05-21",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "RCB",
+   "GT"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 70,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1359544"
+ },
+ {
+  "id": "2023-71",
+  "season": 2023,
+  "date": "2023-05-23",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "CSK",
+   "GT"
+  ],
+  "homeTeam": "CSK",
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Qualifier 1",
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1370350"
+ },
+ {
+  "id": "2023-72",
+  "season": 2023,
+  "date": "2023-05-24",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "MI",
+   "LSG"
+  ],
+  "homeTeam": null,
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Eliminator",
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1370351"
+ },
+ {
+  "id": "2023-73",
+  "season": 2023,
+  "date": "2023-05-26",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "MI"
+  ],
+  "homeTeam": "GT",
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Qualifier 2",
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1370352"
+ },
+ {
+  "id": "2023-74",
+  "season": 2023,
+  "date": "2023-05-29",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "CSK"
+  ],
+  "homeTeam": "GT",
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Final",
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1370353"
+ },
+ {
+  "id": "2024-01",
+  "season": 2024,
+  "date": "2024-03-22",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "RCB",
+   "CSK"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 1,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422119"
+ },
+ {
+  "id": "2024-02",
+  "season": 2024,
+  "date": "2024-03-23",
+  "slot": "15:30",
+  "venue": "mullanpur",
+  "teams": [
+   "DC",
+   "PBKS"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 2,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422120"
+ },
+ {
+  "id": "2024-03",
+  "season": 2024,
+  "date": "2024-03-23",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "KKR",
+   "SRH"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 3,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422121"
+ },
+ {
+  "id": "2024-04",
+  "season": 2024,
+  "date": "2024-03-24",
+  "slot": "15:30",
+  "venue": "jaipur",
+  "teams": [
+   "RR",
+   "LSG"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 4,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422122"
+ },
+ {
+  "id": "2024-05",
+  "season": 2024,
+  "date": "2024-03-24",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "MI"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 5,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422123"
+ },
+ {
+  "id": "2024-06",
+  "season": 2024,
+  "date": "2024-03-25",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "PBKS",
+   "RCB"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 6,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422124"
+ },
+ {
+  "id": "2024-07",
+  "season": 2024,
+  "date": "2024-03-26",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "CSK",
+   "GT"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 7,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422125"
+ },
+ {
+  "id": "2024-08",
+  "season": 2024,
+  "date": "2024-03-27",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "SRH",
+   "MI"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 8,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422126"
+ },
+ {
+  "id": "2024-09",
+  "season": 2024,
+  "date": "2024-03-28",
+  "slot": "19:30",
+  "venue": "jaipur",
+  "teams": [
+   "RR",
+   "DC"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 9,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422127"
+ },
+ {
+  "id": "2024-10",
+  "season": 2024,
+  "date": "2024-03-29",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "RCB",
+   "KKR"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 10,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422128"
+ },
+ {
+  "id": "2024-11",
+  "season": 2024,
+  "date": "2024-03-30",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "LSG",
+   "PBKS"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 11,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422129"
+ },
+ {
+  "id": "2024-12",
+  "season": 2024,
+  "date": "2024-03-31",
+  "slot": "15:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "SRH",
+   "GT"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 12,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422130"
+ },
+ {
+  "id": "2024-13",
+  "season": 2024,
+  "date": "2024-03-31",
+  "slot": "19:30",
+  "venue": "visakhapatnam",
+  "teams": [
+   "DC",
+   "CSK"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 13,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422131"
+ },
+ {
+  "id": "2024-14",
+  "season": 2024,
+  "date": "2024-04-01",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "MI",
+   "RR"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 14,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422132"
+ },
+ {
+  "id": "2024-15",
+  "season": 2024,
+  "date": "2024-04-02",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "LSG",
+   "RCB"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 15,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422133"
+ },
+ {
+  "id": "2024-16",
+  "season": 2024,
+  "date": "2024-04-03",
+  "slot": "19:30",
+  "venue": "visakhapatnam",
+  "teams": [
+   "KKR",
+   "DC"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 16,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422134"
+ },
+ {
+  "id": "2024-17",
+  "season": 2024,
+  "date": "2024-04-04",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "PBKS"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 17,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422135"
+ },
+ {
+  "id": "2024-18",
+  "season": 2024,
+  "date": "2024-04-05",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "CSK",
+   "SRH"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 18,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422136"
+ },
+ {
+  "id": "2024-19",
+  "season": 2024,
+  "date": "2024-04-06",
+  "slot": "19:30",
+  "venue": "jaipur",
+  "teams": [
+   "RCB",
+   "RR"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 19,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422137"
+ },
+ {
+  "id": "2024-20",
+  "season": 2024,
+  "date": "2024-04-07",
+  "slot": "15:30",
+  "venue": "wankhede",
+  "teams": [
+   "MI",
+   "DC"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 20,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422138"
+ },
+ {
+  "id": "2024-21",
+  "season": 2024,
+  "date": "2024-04-07",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "LSG",
+   "GT"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 21,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1422139"
+ },
+ {
+  "id": "2024-22",
+  "season": 2024,
+  "date": "2024-04-08",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "KKR",
+   "CSK"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 22,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426260"
+ },
+ {
+  "id": "2024-23",
+  "season": 2024,
+  "date": "2024-04-09",
+  "slot": "19:30",
+  "venue": "mullanpur",
+  "teams": [
+   "SRH",
+   "PBKS"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 23,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426261"
+ },
+ {
+  "id": "2024-24",
+  "season": 2024,
+  "date": "2024-04-10",
+  "slot": "19:30",
+  "venue": "jaipur",
+  "teams": [
+   "RR",
+   "GT"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 24,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426262"
+ },
+ {
+  "id": "2024-25",
+  "season": 2024,
+  "date": "2024-04-11",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "RCB",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 25,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426263"
+ },
+ {
+  "id": "2024-26",
+  "season": 2024,
+  "date": "2024-04-12",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "LSG",
+   "DC"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 26,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426264"
+ },
+ {
+  "id": "2024-27",
+  "season": 2024,
+  "date": "2024-04-13",
+  "slot": "19:30",
+  "venue": "mullanpur",
+  "teams": [
+   "PBKS",
+   "RR"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 27,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426265"
+ },
+ {
+  "id": "2024-28",
+  "season": 2024,
+  "date": "2024-04-14",
+  "slot": "15:30",
+  "venue": "kolkata",
+  "teams": [
+   "LSG",
+   "KKR"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 28,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426266"
+ },
+ {
+  "id": "2024-29",
+  "season": 2024,
+  "date": "2024-04-14",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "CSK",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 29,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426267"
+ },
+ {
+  "id": "2024-30",
+  "season": 2024,
+  "date": "2024-04-15",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "SRH",
+   "RCB"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 30,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426268"
+ },
+ {
+  "id": "2024-31",
+  "season": 2024,
+  "date": "2024-04-16",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "KKR",
+   "RR"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 31,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426269"
+ },
+ {
+  "id": "2024-32",
+  "season": 2024,
+  "date": "2024-04-17",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "DC"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 32,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426270"
+ },
+ {
+  "id": "2024-33",
+  "season": 2024,
+  "date": "2024-04-18",
+  "slot": "19:30",
+  "venue": "mullanpur",
+  "teams": [
+   "MI",
+   "PBKS"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 33,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426271"
+ },
+ {
+  "id": "2024-34",
+  "season": 2024,
+  "date": "2024-04-19",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "CSK",
+   "LSG"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 34,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426272"
+ },
+ {
+  "id": "2024-35",
+  "season": 2024,
+  "date": "2024-04-20",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "SRH",
+   "DC"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 35,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426273"
+ },
+ {
+  "id": "2024-36",
+  "season": 2024,
+  "date": "2024-04-21",
+  "slot": "15:30",
+  "venue": "kolkata",
+  "teams": [
+   "KKR",
+   "RCB"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 36,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426274"
+ },
+ {
+  "id": "2024-37",
+  "season": 2024,
+  "date": "2024-04-21",
+  "slot": "19:30",
+  "venue": "mullanpur",
+  "teams": [
+   "PBKS",
+   "GT"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 37,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426275"
+ },
+ {
+  "id": "2024-38",
+  "season": 2024,
+  "date": "2024-04-22",
+  "slot": "19:30",
+  "venue": "jaipur",
+  "teams": [
+   "MI",
+   "RR"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 38,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426276"
+ },
+ {
+  "id": "2024-39",
+  "season": 2024,
+  "date": "2024-04-23",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "CSK",
+   "LSG"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 39,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426277"
+ },
+ {
+  "id": "2024-40",
+  "season": 2024,
+  "date": "2024-04-24",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "DC",
+   "GT"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 40,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426278"
+ },
+ {
+  "id": "2024-41",
+  "season": 2024,
+  "date": "2024-04-25",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "RCB",
+   "SRH"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 41,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426279"
+ },
+ {
+  "id": "2024-42",
+  "season": 2024,
+  "date": "2024-04-26",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "KKR",
+   "PBKS"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 42,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426280"
+ },
+ {
+  "id": "2024-43",
+  "season": 2024,
+  "date": "2024-04-27",
+  "slot": "15:30",
+  "venue": "delhi",
+  "teams": [
+   "DC",
+   "MI"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 43,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426281"
+ },
+ {
+  "id": "2024-44",
+  "season": 2024,
+  "date": "2024-04-27",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "LSG",
+   "RR"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 44,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426282"
+ },
+ {
+  "id": "2024-45",
+  "season": 2024,
+  "date": "2024-04-28",
+  "slot": "15:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "RCB"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 45,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426283"
+ },
+ {
+  "id": "2024-46",
+  "season": 2024,
+  "date": "2024-04-28",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "CSK",
+   "SRH"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 46,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426284"
+ },
+ {
+  "id": "2024-47",
+  "season": 2024,
+  "date": "2024-04-29",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "DC",
+   "KKR"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 47,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426285"
+ },
+ {
+  "id": "2024-48",
+  "season": 2024,
+  "date": "2024-04-30",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "MI",
+   "LSG"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 48,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426286"
+ },
+ {
+  "id": "2024-49",
+  "season": 2024,
+  "date": "2024-05-01",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "CSK",
+   "PBKS"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 49,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426287"
+ },
+ {
+  "id": "2024-50",
+  "season": 2024,
+  "date": "2024-05-02",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "SRH",
+   "RR"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 50,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426288"
+ },
+ {
+  "id": "2024-51",
+  "season": 2024,
+  "date": "2024-05-03",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "KKR",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 51,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426289"
+ },
+ {
+  "id": "2024-52",
+  "season": 2024,
+  "date": "2024-05-04",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "GT",
+   "RCB"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 52,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426290"
+ },
+ {
+  "id": "2024-53",
+  "season": 2024,
+  "date": "2024-05-05",
+  "slot": "15:30",
+  "venue": "dharamsala",
+  "teams": [
+   "CSK",
+   "PBKS"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 53,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426291"
+ },
+ {
+  "id": "2024-54",
+  "season": 2024,
+  "date": "2024-05-05",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "KKR",
+   "LSG"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 54,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426292"
+ },
+ {
+  "id": "2024-55",
+  "season": 2024,
+  "date": "2024-05-06",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "SRH",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 55,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426293"
+ },
+ {
+  "id": "2024-56",
+  "season": 2024,
+  "date": "2024-05-07",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "DC",
+   "RR"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 56,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426294"
+ },
+ {
+  "id": "2024-57",
+  "season": 2024,
+  "date": "2024-05-08",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "LSG",
+   "SRH"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 57,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426295"
+ },
+ {
+  "id": "2024-58",
+  "season": 2024,
+  "date": "2024-05-09",
+  "slot": "19:30",
+  "venue": "dharamsala",
+  "teams": [
+   "RCB",
+   "PBKS"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 58,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426296"
+ },
+ {
+  "id": "2024-59",
+  "season": 2024,
+  "date": "2024-05-10",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "CSK"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 59,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426297"
+ },
+ {
+  "id": "2024-60",
+  "season": 2024,
+  "date": "2024-05-11",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "KKR",
+   "MI"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 60,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426298"
+ },
+ {
+  "id": "2024-61",
+  "season": 2024,
+  "date": "2024-05-12",
+  "slot": "15:30",
+  "venue": "chennai",
+  "teams": [
+   "RR",
+   "CSK"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 61,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426299"
+ },
+ {
+  "id": "2024-62",
+  "season": 2024,
+  "date": "2024-05-12",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "RCB",
+   "DC"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 62,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426300"
+ },
+ {
+  "id": "2024-63",
+  "season": 2024,
+  "date": "2024-05-13",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "KKR"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": null,
+  "playoffStage": null,
+  "winner": null,
+  "resultType": "abandoned",
+  "source": "manual",
+  "cricsheetId": null
+ },
+ {
+  "id": "2024-64",
+  "season": 2024,
+  "date": "2024-05-14",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "DC",
+   "LSG"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 64,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426302"
+ },
+ {
+  "id": "2024-65",
+  "season": 2024,
+  "date": "2024-05-15",
+  "slot": "19:30",
+  "venue": "guwahati",
+  "teams": [
+   "RR",
+   "PBKS"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 65,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426303"
+ },
+ {
+  "id": "2024-66",
+  "season": 2024,
+  "date": "2024-05-16",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "SRH",
+   "GT"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": null,
+  "playoffStage": null,
+  "winner": null,
+  "resultType": "abandoned",
+  "source": "manual",
+  "cricsheetId": null
+ },
+ {
+  "id": "2024-67",
+  "season": 2024,
+  "date": "2024-05-17",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "LSG",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 67,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426305"
+ },
+ {
+  "id": "2024-68",
+  "season": 2024,
+  "date": "2024-05-18",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "RCB",
+   "CSK"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 68,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426306"
+ },
+ {
+  "id": "2024-69",
+  "season": 2024,
+  "date": "2024-05-19",
+  "slot": "15:30",
+  "venue": "hyderabad",
+  "teams": [
+   "PBKS",
+   "SRH"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 69,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426307"
+ },
+ {
+  "id": "2024-70",
+  "season": 2024,
+  "date": "2024-05-19",
+  "slot": "19:30",
+  "venue": "guwahati",
+  "teams": [
+   "RR",
+   "KKR"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": null,
+  "playoffStage": null,
+  "winner": null,
+  "resultType": "abandoned",
+  "source": "manual",
+  "cricsheetId": null
+ },
+ {
+  "id": "2024-71",
+  "season": 2024,
+  "date": "2024-05-21",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "SRH",
+   "KKR"
+  ],
+  "homeTeam": null,
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Qualifier 1",
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426309"
+ },
+ {
+  "id": "2024-72",
+  "season": 2024,
+  "date": "2024-05-22",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "RCB",
+   "RR"
+  ],
+  "homeTeam": null,
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Eliminator",
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426310"
+ },
+ {
+  "id": "2024-73",
+  "season": 2024,
+  "date": "2024-05-24",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "SRH",
+   "RR"
+  ],
+  "homeTeam": null,
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Qualifier 2",
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426311"
+ },
+ {
+  "id": "2024-74",
+  "season": 2024,
+  "date": "2024-05-26",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "SRH",
+   "KKR"
+  ],
+  "homeTeam": null,
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Final",
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1426312"
+ },
+ {
+  "id": "2025-01",
+  "season": 2025,
+  "date": "2025-03-22",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "KKR",
+   "RCB"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 1,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473438"
+ },
+ {
+  "id": "2025-02",
+  "season": 2025,
+  "date": "2025-03-23",
+  "slot": "15:30",
+  "venue": "hyderabad",
+  "teams": [
+   "SRH",
+   "RR"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 2,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473439"
+ },
+ {
+  "id": "2025-03",
+  "season": 2025,
+  "date": "2025-03-23",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "MI",
+   "CSK"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 3,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473440"
+ },
+ {
+  "id": "2025-04",
+  "season": 2025,
+  "date": "2025-03-24",
+  "slot": "19:30",
+  "venue": "visakhapatnam",
+  "teams": [
+   "LSG",
+   "DC"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 4,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473441"
+ },
+ {
+  "id": "2025-05",
+  "season": 2025,
+  "date": "2025-03-25",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "PBKS",
+   "GT"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 5,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473442"
+ },
+ {
+  "id": "2025-06",
+  "season": 2025,
+  "date": "2025-03-26",
+  "slot": "19:30",
+  "venue": "guwahati",
+  "teams": [
+   "RR",
+   "KKR"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 6,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473443"
+ },
+ {
+  "id": "2025-07",
+  "season": 2025,
+  "date": "2025-03-27",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "SRH",
+   "LSG"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 7,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473444"
+ },
+ {
+  "id": "2025-08",
+  "season": 2025,
+  "date": "2025-03-28",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "RCB",
+   "CSK"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 8,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473445"
+ },
+ {
+  "id": "2025-09",
+  "season": 2025,
+  "date": "2025-03-29",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "MI"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 9,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473446"
+ },
+ {
+  "id": "2025-10",
+  "season": 2025,
+  "date": "2025-03-30",
+  "slot": "15:30",
+  "venue": "visakhapatnam",
+  "teams": [
+   "SRH",
+   "DC"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 10,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473447"
+ },
+ {
+  "id": "2025-11",
+  "season": 2025,
+  "date": "2025-03-30",
+  "slot": "19:30",
+  "venue": "guwahati",
+  "teams": [
+   "RR",
+   "CSK"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 11,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473448"
+ },
+ {
+  "id": "2025-12",
+  "season": 2025,
+  "date": "2025-03-31",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "KKR",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 12,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473449"
+ },
+ {
+  "id": "2025-13",
+  "season": 2025,
+  "date": "2025-04-01",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "LSG",
+   "PBKS"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 13,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473450"
+ },
+ {
+  "id": "2025-14",
+  "season": 2025,
+  "date": "2025-04-02",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "RCB",
+   "GT"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 14,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473451"
+ },
+ {
+  "id": "2025-15",
+  "season": 2025,
+  "date": "2025-04-03",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "KKR",
+   "SRH"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 15,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473452"
+ },
+ {
+  "id": "2025-16",
+  "season": 2025,
+  "date": "2025-04-04",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "LSG",
+   "MI"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 16,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473453"
+ },
+ {
+  "id": "2025-17",
+  "season": 2025,
+  "date": "2025-04-05",
+  "slot": "15:30",
+  "venue": "chennai",
+  "teams": [
+   "DC",
+   "CSK"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 17,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473454"
+ },
+ {
+  "id": "2025-18",
+  "season": 2025,
+  "date": "2025-04-05",
+  "slot": "19:30",
+  "venue": "mullanpur",
+  "teams": [
+   "RR",
+   "PBKS"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 18,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473455"
+ },
+ {
+  "id": "2025-19",
+  "season": 2025,
+  "date": "2025-04-06",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "SRH",
+   "GT"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 19,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473457"
+ },
+ {
+  "id": "2025-20",
+  "season": 2025,
+  "date": "2025-04-07",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "RCB",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 20,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473458"
+ },
+ {
+  "id": "2025-21",
+  "season": 2025,
+  "date": "2025-04-08",
+  "slot": "15:30",
+  "venue": "kolkata",
+  "teams": [
+   "LSG",
+   "KKR"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 21,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473456"
+ },
+ {
+  "id": "2025-22",
+  "season": 2025,
+  "date": "2025-04-08",
+  "slot": "19:30",
+  "venue": "mullanpur",
+  "teams": [
+   "PBKS",
+   "CSK"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 22,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473459"
+ },
+ {
+  "id": "2025-23",
+  "season": 2025,
+  "date": "2025-04-09",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "RR"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 23,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473460"
+ },
+ {
+  "id": "2025-24",
+  "season": 2025,
+  "date": "2025-04-10",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "RCB",
+   "DC"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 24,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473461"
+ },
+ {
+  "id": "2025-25",
+  "season": 2025,
+  "date": "2025-04-11",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "CSK",
+   "KKR"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 25,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473462"
+ },
+ {
+  "id": "2025-26",
+  "season": 2025,
+  "date": "2025-04-12",
+  "slot": "15:30",
+  "venue": "lucknow",
+  "teams": [
+   "GT",
+   "LSG"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 26,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473463"
+ },
+ {
+  "id": "2025-27",
+  "season": 2025,
+  "date": "2025-04-12",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "PBKS",
+   "SRH"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 27,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473464"
+ },
+ {
+  "id": "2025-28",
+  "season": 2025,
+  "date": "2025-04-13",
+  "slot": "15:30",
+  "venue": "jaipur",
+  "teams": [
+   "RR",
+   "RCB"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 28,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473465"
+ },
+ {
+  "id": "2025-29",
+  "season": 2025,
+  "date": "2025-04-13",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "MI",
+   "DC"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 29,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473466"
+ },
+ {
+  "id": "2025-30",
+  "season": 2025,
+  "date": "2025-04-14",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "LSG",
+   "CSK"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 30,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473467"
+ },
+ {
+  "id": "2025-31",
+  "season": 2025,
+  "date": "2025-04-15",
+  "slot": "19:30",
+  "venue": "mullanpur",
+  "teams": [
+   "PBKS",
+   "KKR"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 31,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473468"
+ },
+ {
+  "id": "2025-32",
+  "season": 2025,
+  "date": "2025-04-16",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "DC",
+   "RR"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 32,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "tie",
+  "source": "cricsheet",
+  "cricsheetId": "1473469"
+ },
+ {
+  "id": "2025-33",
+  "season": 2025,
+  "date": "2025-04-17",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "SRH",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 33,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473470"
+ },
+ {
+  "id": "2025-34",
+  "season": 2025,
+  "date": "2025-04-18",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "RCB",
+   "PBKS"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 34,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473471"
+ },
+ {
+  "id": "2025-35",
+  "season": 2025,
+  "date": "2025-04-19",
+  "slot": "15:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "DC",
+   "GT"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 35,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473472"
+ },
+ {
+  "id": "2025-36",
+  "season": 2025,
+  "date": "2025-04-19",
+  "slot": "19:30",
+  "venue": "jaipur",
+  "teams": [
+   "LSG",
+   "RR"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 36,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473473"
+ },
+ {
+  "id": "2025-37",
+  "season": 2025,
+  "date": "2025-04-20",
+  "slot": "15:30",
+  "venue": "mullanpur",
+  "teams": [
+   "PBKS",
+   "RCB"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 37,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473474"
+ },
+ {
+  "id": "2025-38",
+  "season": 2025,
+  "date": "2025-04-20",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "CSK",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 38,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473475"
+ },
+ {
+  "id": "2025-39",
+  "season": 2025,
+  "date": "2025-04-21",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "GT",
+   "KKR"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 39,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473476"
+ },
+ {
+  "id": "2025-40",
+  "season": 2025,
+  "date": "2025-04-22",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "LSG",
+   "DC"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 40,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473477"
+ },
+ {
+  "id": "2025-41",
+  "season": 2025,
+  "date": "2025-04-23",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "SRH",
+   "MI"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 41,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473478"
+ },
+ {
+  "id": "2025-42",
+  "season": 2025,
+  "date": "2025-04-24",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "RCB",
+   "RR"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 42,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473479"
+ },
+ {
+  "id": "2025-43",
+  "season": 2025,
+  "date": "2025-04-25",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "CSK",
+   "SRH"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 43,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473480"
+ },
+ {
+  "id": "2025-44",
+  "season": 2025,
+  "date": "2025-04-26",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "PBKS",
+   "KKR"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 44,
+  "playoffStage": null,
+  "winner": null,
+  "resultType": "no result",
+  "source": "cricsheet",
+  "cricsheetId": "1473481"
+ },
+ {
+  "id": "2025-45",
+  "season": 2025,
+  "date": "2025-04-27",
+  "slot": "15:30",
+  "venue": "wankhede",
+  "teams": [
+   "MI",
+   "LSG"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 45,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473482"
+ },
+ {
+  "id": "2025-46",
+  "season": 2025,
+  "date": "2025-04-27",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "DC",
+   "RCB"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 46,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473483"
+ },
+ {
+  "id": "2025-47",
+  "season": 2025,
+  "date": "2025-04-28",
+  "slot": "19:30",
+  "venue": "jaipur",
+  "teams": [
+   "GT",
+   "RR"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 47,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473484"
+ },
+ {
+  "id": "2025-48",
+  "season": 2025,
+  "date": "2025-04-29",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "KKR",
+   "DC"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 48,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473485"
+ },
+ {
+  "id": "2025-49",
+  "season": 2025,
+  "date": "2025-04-30",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "CSK",
+   "PBKS"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 49,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473486"
+ },
+ {
+  "id": "2025-50",
+  "season": 2025,
+  "date": "2025-05-01",
+  "slot": "19:30",
+  "venue": "jaipur",
+  "teams": [
+   "MI",
+   "RR"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 50,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473487"
+ },
+ {
+  "id": "2025-51",
+  "season": 2025,
+  "date": "2025-05-02",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "SRH"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 51,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473488"
+ },
+ {
+  "id": "2025-52",
+  "season": 2025,
+  "date": "2025-05-03",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "RCB",
+   "CSK"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 52,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473489"
+ },
+ {
+  "id": "2025-53",
+  "season": 2025,
+  "date": "2025-05-04",
+  "slot": "15:30",
+  "venue": "kolkata",
+  "teams": [
+   "KKR",
+   "RR"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 53,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473490"
+ },
+ {
+  "id": "2025-54",
+  "season": 2025,
+  "date": "2025-05-04",
+  "slot": "19:30",
+  "venue": "dharamsala",
+  "teams": [
+   "PBKS",
+   "LSG"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 54,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473491"
+ },
+ {
+  "id": "2025-55",
+  "season": 2025,
+  "date": "2025-05-05",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "DC",
+   "SRH"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 55,
+  "playoffStage": null,
+  "winner": null,
+  "resultType": "no result",
+  "source": "cricsheet",
+  "cricsheetId": "1473492"
+ },
+ {
+  "id": "2025-56",
+  "season": 2025,
+  "date": "2025-05-06",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "MI",
+   "GT"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 56,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473493"
+ },
+ {
+  "id": "2025-57",
+  "season": 2025,
+  "date": "2025-05-07",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "KKR",
+   "CSK"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 57,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473494"
+ },
+ {
+  "id": "2025-58",
+  "season": 2025,
+  "date": "2025-05-08",
+  "slot": "19:30",
+  "venue": "dharamsala",
+  "teams": [
+   "PBKS",
+   "DC"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 58,
+  "playoffStage": null,
+  "winner": null,
+  "resultType": "no result",
+  "source": "cricsheet",
+  "cricsheetId": "1473495"
+ },
+ {
+  "id": "2025-59",
+  "season": 2025,
+  "date": "2025-05-17",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "RCB",
+   "KKR"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": null,
+  "playoffStage": null,
+  "winner": null,
+  "resultType": "abandoned",
+  "source": "manual",
+  "cricsheetId": null
+ },
+ {
+  "id": "2025-60",
+  "season": 2025,
+  "date": "2025-05-18",
+  "slot": "15:30",
+  "venue": "jaipur",
+  "teams": [
+   "PBKS",
+   "RR"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 59,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473497"
+ },
+ {
+  "id": "2025-61",
+  "season": 2025,
+  "date": "2025-05-18",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "DC",
+   "GT"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 60,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473498"
+ },
+ {
+  "id": "2025-62",
+  "season": 2025,
+  "date": "2025-05-19",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "LSG",
+   "SRH"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 61,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473499"
+ },
+ {
+  "id": "2025-63",
+  "season": 2025,
+  "date": "2025-05-20",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "CSK",
+   "RR"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 62,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473500"
+ },
+ {
+  "id": "2025-64",
+  "season": 2025,
+  "date": "2025-05-21",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "MI",
+   "DC"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 63,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473501"
+ },
+ {
+  "id": "2025-65",
+  "season": 2025,
+  "date": "2025-05-22",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "LSG",
+   "GT"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 64,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473502"
+ },
+ {
+  "id": "2025-66",
+  "season": 2025,
+  "date": "2025-05-23",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "SRH",
+   "RCB"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 65,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473503"
+ },
+ {
+  "id": "2025-67",
+  "season": 2025,
+  "date": "2025-05-24",
+  "slot": "19:30",
+  "venue": "jaipur",
+  "teams": [
+   "PBKS",
+   "DC"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 66,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1485779"
+ },
+ {
+  "id": "2025-68",
+  "season": 2025,
+  "date": "2025-05-25",
+  "slot": "15:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "CSK",
+   "GT"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 67,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473504"
+ },
+ {
+  "id": "2025-69",
+  "season": 2025,
+  "date": "2025-05-25",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "SRH",
+   "KKR"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 68,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473505"
+ },
+ {
+  "id": "2025-70",
+  "season": 2025,
+  "date": "2025-05-26",
+  "slot": "19:30",
+  "venue": "jaipur",
+  "teams": [
+   "MI",
+   "PBKS"
+  ],
+  "homeTeam": null,
+  "stage": "league",
+  "matchNumber": 69,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473506"
+ },
+ {
+  "id": "2025-71",
+  "season": 2025,
+  "date": "2025-05-27",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "LSG",
+   "RCB"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 70,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473507"
+ },
+ {
+  "id": "2025-72",
+  "season": 2025,
+  "date": "2025-05-29",
+  "slot": "19:30",
+  "venue": "mullanpur",
+  "teams": [
+   "PBKS",
+   "RCB"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Qualifier 1",
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473508"
+ },
+ {
+  "id": "2025-73",
+  "season": 2025,
+  "date": "2025-05-30",
+  "slot": "19:30",
+  "venue": "mullanpur",
+  "teams": [
+   "MI",
+   "GT"
+  ],
+  "homeTeam": null,
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Eliminator",
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473509"
+ },
+ {
+  "id": "2025-74",
+  "season": 2025,
+  "date": "2025-06-01",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "MI",
+   "PBKS"
+  ],
+  "homeTeam": null,
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Qualifier 2",
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473510"
+ },
+ {
+  "id": "2025-75",
+  "season": 2025,
+  "date": "2025-06-03",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "RCB",
+   "PBKS"
+  ],
+  "homeTeam": null,
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Final",
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1473511"
+ },
+ {
+  "id": "2026-01",
+  "season": 2026,
+  "date": "2026-03-28",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "SRH",
+   "RCB"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 1,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527674"
+ },
+ {
+  "id": "2026-02",
+  "season": 2026,
+  "date": "2026-03-29",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "KKR",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 2,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527675"
+ },
+ {
+  "id": "2026-03",
+  "season": 2026,
+  "date": "2026-03-30",
+  "slot": "19:30",
+  "venue": "guwahati",
+  "teams": [
+   "CSK",
+   "RR"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 3,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527676"
+ },
+ {
+  "id": "2026-04",
+  "season": 2026,
+  "date": "2026-03-31",
+  "slot": "19:30",
+  "venue": "mullanpur",
+  "teams": [
+   "GT",
+   "PBKS"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 4,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527677"
+ },
+ {
+  "id": "2026-05",
+  "season": 2026,
+  "date": "2026-04-01",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "LSG",
+   "DC"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 5,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527678"
+ },
+ {
+  "id": "2026-06",
+  "season": 2026,
+  "date": "2026-04-02",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "SRH",
+   "KKR"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 6,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527679"
+ },
+ {
+  "id": "2026-07",
+  "season": 2026,
+  "date": "2026-04-03",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "CSK",
+   "PBKS"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 7,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527680"
+ },
+ {
+  "id": "2026-08",
+  "season": 2026,
+  "date": "2026-04-04",
+  "slot": "15:30",
+  "venue": "delhi",
+  "teams": [
+   "MI",
+   "DC"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 8,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527681"
+ },
+ {
+  "id": "2026-09",
+  "season": 2026,
+  "date": "2026-04-04",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "RR",
+   "GT"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 9,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527682"
+ },
+ {
+  "id": "2026-10",
+  "season": 2026,
+  "date": "2026-04-05",
+  "slot": "15:30",
+  "venue": "hyderabad",
+  "teams": [
+   "SRH",
+   "LSG"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 10,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527683"
+ },
+ {
+  "id": "2026-11",
+  "season": 2026,
+  "date": "2026-04-05",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "RCB",
+   "CSK"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 11,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527684"
+ },
+ {
+  "id": "2026-12",
+  "season": 2026,
+  "date": "2026-04-06",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "KKR",
+   "PBKS"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 12,
+  "playoffStage": null,
+  "winner": null,
+  "resultType": "no result",
+  "source": "cricsheet",
+  "cricsheetId": "1527685"
+ },
+ {
+  "id": "2026-13",
+  "season": 2026,
+  "date": "2026-04-07",
+  "slot": "19:30",
+  "venue": "guwahati",
+  "teams": [
+   "RR",
+   "MI"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 13,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527686"
+ },
+ {
+  "id": "2026-14",
+  "season": 2026,
+  "date": "2026-04-08",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "GT",
+   "DC"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 14,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527687"
+ },
+ {
+  "id": "2026-15",
+  "season": 2026,
+  "date": "2026-04-09",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "KKR",
+   "LSG"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 15,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527688"
+ },
+ {
+  "id": "2026-16",
+  "season": 2026,
+  "date": "2026-04-10",
+  "slot": "19:30",
+  "venue": "guwahati",
+  "teams": [
+   "RCB",
+   "RR"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 16,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527689"
+ },
+ {
+  "id": "2026-17",
+  "season": 2026,
+  "date": "2026-04-11",
+  "slot": "15:30",
+  "venue": "mullanpur",
+  "teams": [
+   "SRH",
+   "PBKS"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 17,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527690"
+ },
+ {
+  "id": "2026-18",
+  "season": 2026,
+  "date": "2026-04-11",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "CSK",
+   "DC"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 18,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527691"
+ },
+ {
+  "id": "2026-19",
+  "season": 2026,
+  "date": "2026-04-12",
+  "slot": "15:30",
+  "venue": "lucknow",
+  "teams": [
+   "LSG",
+   "GT"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 19,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527692"
+ },
+ {
+  "id": "2026-20",
+  "season": 2026,
+  "date": "2026-04-12",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "RCB",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 20,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1527693"
+ },
+ {
+  "id": "2026-21",
+  "season": 2026,
+  "date": "2026-04-13",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "SRH",
+   "RR"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 21,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529264"
+ },
+ {
+  "id": "2026-22",
+  "season": 2026,
+  "date": "2026-04-14",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "CSK",
+   "KKR"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 22,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529265"
+ },
+ {
+  "id": "2026-23",
+  "season": 2026,
+  "date": "2026-04-15",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "LSG",
+   "RCB"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 23,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529266"
+ },
+ {
+  "id": "2026-24",
+  "season": 2026,
+  "date": "2026-04-16",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "MI",
+   "PBKS"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 24,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529267"
+ },
+ {
+  "id": "2026-25",
+  "season": 2026,
+  "date": "2026-04-17",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "KKR",
+   "GT"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 25,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529268"
+ },
+ {
+  "id": "2026-26",
+  "season": 2026,
+  "date": "2026-04-18",
+  "slot": "15:30",
+  "venue": "bengaluru",
+  "teams": [
+   "RCB",
+   "DC"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 26,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529269"
+ },
+ {
+  "id": "2026-27",
+  "season": 2026,
+  "date": "2026-04-18",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "SRH",
+   "CSK"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 27,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529270"
+ },
+ {
+  "id": "2026-28",
+  "season": 2026,
+  "date": "2026-04-19",
+  "slot": "15:30",
+  "venue": "kolkata",
+  "teams": [
+   "RR",
+   "KKR"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 28,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529271"
+ },
+ {
+  "id": "2026-29",
+  "season": 2026,
+  "date": "2026-04-19",
+  "slot": "19:30",
+  "venue": "mullanpur",
+  "teams": [
+   "PBKS",
+   "LSG"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 29,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529272"
+ },
+ {
+  "id": "2026-30",
+  "season": 2026,
+  "date": "2026-04-20",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "MI",
+   "GT"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 30,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529273"
+ },
+ {
+  "id": "2026-31",
+  "season": 2026,
+  "date": "2026-04-21",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "SRH",
+   "DC"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 31,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529274"
+ },
+ {
+  "id": "2026-32",
+  "season": 2026,
+  "date": "2026-04-22",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "RR",
+   "LSG"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 32,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529275"
+ },
+ {
+  "id": "2026-33",
+  "season": 2026,
+  "date": "2026-04-23",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "CSK",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 33,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529276"
+ },
+ {
+  "id": "2026-34",
+  "season": 2026,
+  "date": "2026-04-24",
+  "slot": "19:30",
+  "venue": "bengaluru",
+  "teams": [
+   "GT",
+   "RCB"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 34,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529277"
+ },
+ {
+  "id": "2026-35",
+  "season": 2026,
+  "date": "2026-04-25",
+  "slot": "15:30",
+  "venue": "delhi",
+  "teams": [
+   "DC",
+   "PBKS"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 35,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529278"
+ },
+ {
+  "id": "2026-36",
+  "season": 2026,
+  "date": "2026-04-25",
+  "slot": "19:30",
+  "venue": "jaipur",
+  "teams": [
+   "RR",
+   "SRH"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 36,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529279"
+ },
+ {
+  "id": "2026-37",
+  "season": 2026,
+  "date": "2026-04-26",
+  "slot": "15:30",
+  "venue": "chennai",
+  "teams": [
+   "CSK",
+   "GT"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 37,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529280"
+ },
+ {
+  "id": "2026-38",
+  "season": 2026,
+  "date": "2026-04-26",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "KKR",
+   "LSG"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 38,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "tie",
+  "source": "cricsheet",
+  "cricsheetId": "1529281"
+ },
+ {
+  "id": "2026-39",
+  "season": 2026,
+  "date": "2026-04-27",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "DC",
+   "RCB"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 39,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529282"
+ },
+ {
+  "id": "2026-40",
+  "season": 2026,
+  "date": "2026-04-28",
+  "slot": "19:30",
+  "venue": "mullanpur",
+  "teams": [
+   "PBKS",
+   "RR"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 40,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529283"
+ },
+ {
+  "id": "2026-41",
+  "season": 2026,
+  "date": "2026-04-29",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "MI",
+   "SRH"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 41,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529284"
+ },
+ {
+  "id": "2026-42",
+  "season": 2026,
+  "date": "2026-04-30",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "RCB",
+   "GT"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 42,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529285"
+ },
+ {
+  "id": "2026-43",
+  "season": 2026,
+  "date": "2026-05-01",
+  "slot": "19:30",
+  "venue": "jaipur",
+  "teams": [
+   "RR",
+   "DC"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 43,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529286"
+ },
+ {
+  "id": "2026-44",
+  "season": 2026,
+  "date": "2026-05-02",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "MI",
+   "CSK"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 44,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529287"
+ },
+ {
+  "id": "2026-45",
+  "season": 2026,
+  "date": "2026-05-03",
+  "slot": "15:30",
+  "venue": "hyderabad",
+  "teams": [
+   "SRH",
+   "KKR"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 45,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529288"
+ },
+ {
+  "id": "2026-46",
+  "season": 2026,
+  "date": "2026-05-03",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "PBKS",
+   "GT"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 46,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529289"
+ },
+ {
+  "id": "2026-47",
+  "season": 2026,
+  "date": "2026-05-04",
+  "slot": "19:30",
+  "venue": "wankhede",
+  "teams": [
+   "LSG",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 47,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529290"
+ },
+ {
+  "id": "2026-48",
+  "season": 2026,
+  "date": "2026-05-05",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "DC",
+   "CSK"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 48,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529291"
+ },
+ {
+  "id": "2026-49",
+  "season": 2026,
+  "date": "2026-05-06",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "SRH",
+   "PBKS"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 49,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529292"
+ },
+ {
+  "id": "2026-50",
+  "season": 2026,
+  "date": "2026-05-07",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "LSG",
+   "RCB"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 50,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529293"
+ },
+ {
+  "id": "2026-51",
+  "season": 2026,
+  "date": "2026-05-08",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "DC",
+   "KKR"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 51,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529294"
+ },
+ {
+  "id": "2026-52",
+  "season": 2026,
+  "date": "2026-05-09",
+  "slot": "19:30",
+  "venue": "jaipur",
+  "teams": [
+   "GT",
+   "RR"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 52,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529295"
+ },
+ {
+  "id": "2026-53",
+  "season": 2026,
+  "date": "2026-05-10",
+  "slot": "15:30",
+  "venue": "chennai",
+  "teams": [
+   "LSG",
+   "CSK"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 53,
+  "playoffStage": null,
+  "winner": "CSK",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529296"
+ },
+ {
+  "id": "2026-54",
+  "season": 2026,
+  "date": "2026-05-10",
+  "slot": "19:30",
+  "venue": "raipur",
+  "teams": [
+   "MI",
+   "RCB"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 54,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529297"
+ },
+ {
+  "id": "2026-55",
+  "season": 2026,
+  "date": "2026-05-11",
+  "slot": "19:30",
+  "venue": "dharamsala",
+  "teams": [
+   "PBKS",
+   "DC"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 55,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529298"
+ },
+ {
+  "id": "2026-56",
+  "season": 2026,
+  "date": "2026-05-12",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "SRH"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 56,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529299"
+ },
+ {
+  "id": "2026-57",
+  "season": 2026,
+  "date": "2026-05-13",
+  "slot": "19:30",
+  "venue": "raipur",
+  "teams": [
+   "KKR",
+   "RCB"
+  ],
+  "homeTeam": "RCB",
+  "stage": "league",
+  "matchNumber": 57,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529300"
+ },
+ {
+  "id": "2026-58",
+  "season": 2026,
+  "date": "2026-05-14",
+  "slot": "19:30",
+  "venue": "dharamsala",
+  "teams": [
+   "PBKS",
+   "MI"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 58,
+  "playoffStage": null,
+  "winner": "MI",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529301"
+ },
+ {
+  "id": "2026-59",
+  "season": 2026,
+  "date": "2026-05-15",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "CSK",
+   "LSG"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 59,
+  "playoffStage": null,
+  "winner": "LSG",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529302"
+ },
+ {
+  "id": "2026-60",
+  "season": 2026,
+  "date": "2026-05-16",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "KKR",
+   "GT"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 60,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529303"
+ },
+ {
+  "id": "2026-61",
+  "season": 2026,
+  "date": "2026-05-17",
+  "slot": "15:30",
+  "venue": "dharamsala",
+  "teams": [
+   "RCB",
+   "PBKS"
+  ],
+  "homeTeam": "PBKS",
+  "stage": "league",
+  "matchNumber": 61,
+  "playoffStage": null,
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529304"
+ },
+ {
+  "id": "2026-62",
+  "season": 2026,
+  "date": "2026-05-17",
+  "slot": "19:30",
+  "venue": "delhi",
+  "teams": [
+   "RR",
+   "DC"
+  ],
+  "homeTeam": "DC",
+  "stage": "league",
+  "matchNumber": 62,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529305"
+ },
+ {
+  "id": "2026-63",
+  "season": 2026,
+  "date": "2026-05-18",
+  "slot": "19:30",
+  "venue": "chennai",
+  "teams": [
+   "CSK",
+   "SRH"
+  ],
+  "homeTeam": "CSK",
+  "stage": "league",
+  "matchNumber": 63,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529306"
+ },
+ {
+  "id": "2026-64",
+  "season": 2026,
+  "date": "2026-05-19",
+  "slot": "19:30",
+  "venue": "jaipur",
+  "teams": [
+   "LSG",
+   "RR"
+  ],
+  "homeTeam": "RR",
+  "stage": "league",
+  "matchNumber": 64,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529307"
+ },
+ {
+  "id": "2026-65",
+  "season": 2026,
+  "date": "2026-05-20",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "MI",
+   "KKR"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 65,
+  "playoffStage": null,
+  "winner": "KKR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529308"
+ },
+ {
+  "id": "2026-66",
+  "season": 2026,
+  "date": "2026-05-21",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "CSK"
+  ],
+  "homeTeam": "GT",
+  "stage": "league",
+  "matchNumber": 66,
+  "playoffStage": null,
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529309"
+ },
+ {
+  "id": "2026-67",
+  "season": 2026,
+  "date": "2026-05-22",
+  "slot": "19:30",
+  "venue": "hyderabad",
+  "teams": [
+   "SRH",
+   "RCB"
+  ],
+  "homeTeam": "SRH",
+  "stage": "league",
+  "matchNumber": 67,
+  "playoffStage": null,
+  "winner": "SRH",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529310"
+ },
+ {
+  "id": "2026-68",
+  "season": 2026,
+  "date": "2026-05-23",
+  "slot": "19:30",
+  "venue": "lucknow",
+  "teams": [
+   "LSG",
+   "PBKS"
+  ],
+  "homeTeam": "LSG",
+  "stage": "league",
+  "matchNumber": 68,
+  "playoffStage": null,
+  "winner": "PBKS",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529311"
+ },
+ {
+  "id": "2026-69",
+  "season": 2026,
+  "date": "2026-05-24",
+  "slot": "15:30",
+  "venue": "wankhede",
+  "teams": [
+   "RR",
+   "MI"
+  ],
+  "homeTeam": "MI",
+  "stage": "league",
+  "matchNumber": 69,
+  "playoffStage": null,
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529312"
+ },
+ {
+  "id": "2026-70",
+  "season": 2026,
+  "date": "2026-05-24",
+  "slot": "19:30",
+  "venue": "kolkata",
+  "teams": [
+   "DC",
+   "KKR"
+  ],
+  "homeTeam": "KKR",
+  "stage": "league",
+  "matchNumber": 70,
+  "playoffStage": null,
+  "winner": "DC",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1529313"
+ },
+ {
+  "id": "2026-71",
+  "season": 2026,
+  "date": "2026-05-26",
+  "slot": "19:30",
+  "venue": "dharamsala",
+  "teams": [
+   "RCB",
+   "GT"
+  ],
+  "homeTeam": null,
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Qualifier 1",
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1535462"
+ },
+ {
+  "id": "2026-72",
+  "season": 2026,
+  "date": "2026-05-27",
+  "slot": "19:30",
+  "venue": "mullanpur",
+  "teams": [
+   "RR",
+   "SRH"
+  ],
+  "homeTeam": null,
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Eliminator",
+  "winner": "RR",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1535463"
+ },
+ {
+  "id": "2026-73",
+  "season": 2026,
+  "date": "2026-05-29",
+  "slot": "19:30",
+  "venue": "mullanpur",
+  "teams": [
+   "RR",
+   "GT"
+  ],
+  "homeTeam": null,
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Qualifier 2",
+  "winner": "GT",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1535464"
+ },
+ {
+  "id": "2026-74",
+  "season": 2026,
+  "date": "2026-05-31",
+  "slot": "19:30",
+  "venue": "ahmedabad",
+  "teams": [
+   "GT",
+   "RCB"
+  ],
+  "homeTeam": "GT",
+  "stage": "playoff",
+  "matchNumber": null,
+  "playoffStage": "Final",
+  "winner": "RCB",
+  "resultType": "win",
+  "source": "cricsheet",
+  "cricsheetId": "1535465"
+ }
+]

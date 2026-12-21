@@ -1,0 +1,22 @@
+# Render blueprint: the API plus the job runner in one free web service (the free tier has no background workers).
+services:
+  - type: web
+    name: pitchmiles-api
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /healthz
+    # Deploy main only after GitHub checks pass: no deploy hook to keep secret, no double deploy.
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ENABLE_WORKER
+        value: "true"
+      - key: MAX_THREADS
+        value: "1"
+      - key: MONGODB_URI
+        sync: false
+      - key: CORS_ORIGIN
+        sync: false

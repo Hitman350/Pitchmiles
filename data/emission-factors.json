@@ -1,0 +1,47 @@
+{
+  "_note": "Defaults; every value can be changed in the app. Sources are listed in the README.",
+  "charterKgPerKm": {
+    "value": 10.7,
+    "unit": "kg CO2 per aircraft-km",
+    "basis": "A320-class jet, about 2.5 to 3 t fuel per hour at about 800 km/h, 3.16 kg CO2 per kg fuel (verify)"
+  },
+  "radiativeForcingMultiplier": {
+    "value": 1.9,
+    "unit": "multiplier",
+    "basis": "Non-CO2 effects of aviation; off by default"
+  },
+  "coachKgPerKm": {
+    "value": 0.9,
+    "unit": "kg CO2 per coach-km",
+    "basis": "About 30 L diesel per 100 km at 2.68 kg CO2 per L (verify)"
+  },
+  "coachesPerTeam": { "value": 2 },
+  "railKgPerPaxKm": {
+    "value": 0.0078,
+    "unit": "kg CO2 per passenger-km",
+    "basis": "India GHG Program, Indian Railways non-suburban, 2014-15"
+  },
+  "railLifecycleKgPerPaxKm": {
+    "value": 0.0115,
+    "unit": "kg CO2 per passenger-km",
+    "basis": "WRI India lifecycle figure; sensitivity check only"
+  },
+  "airPaxKgPerKm": {
+    "value": 0.121,
+    "unit": "kg CO2 per passenger-km",
+    "basis": "India GHG Program, air, CO2 only; comparison only"
+  },
+  "sigmoidPaxKgPerKm": {
+    "value": 0.246,
+    "unit": "kg CO2 per passenger-km",
+    "basis": "Sigmoid IPL study benchmark settings"
+  },
+  "speeds": { "charterKmh": 750, "charterOverheadHours": 1.5, "coachKmh": 55, "railKmPerRoadKm": 1.0 },
+  "grid": {
+    "singaporeGPerKwh": 497,
+    "indiaGPerKwh": 670,
+    "cpuWatts": 3.5,
+    "pue": 1.135,
+    "source": "Our World in Data 2025; Cloud Carbon Footprint coefficients"
+  }
+}

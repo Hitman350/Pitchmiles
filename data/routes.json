@@ -1,0 +1,133 @@
+{
+  "_note": "Curated rail and road data between city hubs. roadKm is approximate driving distance. dayTrainHours is the fastest scheduled daytime train (Vande Bharat, Shatabdi or similar); overnightTrainHours is a one-night sleeper journey. All times are approximate and marked for verification against the Indian Railways timetable; there is no reliable free Indian Railways API. Pairs not listed have no qualifying train, and road distance falls back to straight-line distance times 1.3.",
+  "routes": [
+    {
+      "a": "delhi",
+      "b": "jaipur",
+      "roadKm": 280,
+      "dayTrainHours": 4.5,
+      "overnightTrainHours": null,
+      "verify": true
+    },
+    {
+      "a": "delhi",
+      "b": "chandigarh",
+      "roadKm": 250,
+      "dayTrainHours": 3.3,
+      "overnightTrainHours": null,
+      "verify": true
+    },
+    {
+      "a": "delhi",
+      "b": "lucknow",
+      "roadKm": 555,
+      "dayTrainHours": 6.5,
+      "overnightTrainHours": null,
+      "verify": true
+    },
+    {
+      "a": "delhi",
+      "b": "ahmedabad",
+      "roadKm": 940,
+      "dayTrainHours": null,
+      "overnightTrainHours": 14.5,
+      "verify": true
+    },
+    {
+      "a": "delhi",
+      "b": "mumbai",
+      "roadKm": 1400,
+      "dayTrainHours": null,
+      "overnightTrainHours": 16,
+      "verify": true
+    },
+    {
+      "a": "delhi",
+      "b": "dharamsala",
+      "roadKm": 475,
+      "dayTrainHours": null,
+      "overnightTrainHours": null,
+      "verify": true
+    },
+    {
+      "a": "chandigarh",
+      "b": "dharamsala",
+      "roadKm": 240,
+      "dayTrainHours": null,
+      "overnightTrainHours": null,
+      "verify": true
+    },
+    {
+      "a": "mumbai",
+      "b": "pune",
+      "roadKm": 150,
+      "dayTrainHours": 3.0,
+      "overnightTrainHours": null,
+      "verify": true
+    },
+    {
+      "a": "mumbai",
+      "b": "ahmedabad",
+      "roadKm": 525,
+      "dayTrainHours": 5.5,
+      "overnightTrainHours": null,
+      "verify": true
+    },
+    {
+      "a": "chennai",
+      "b": "bengaluru",
+      "roadKm": 345,
+      "dayTrainHours": 4.5,
+      "overnightTrainHours": null,
+      "verify": true
+    },
+    {
+      "a": "bengaluru",
+      "b": "hyderabad",
+      "roadKm": 570,
+      "dayTrainHours": 8.25,
+      "overnightTrainHours": 11,
+      "verify": true
+    },
+    {
+      "a": "chennai",
+      "b": "hyderabad",
+      "roadKm": 630,
+      "dayTrainHours": null,
+      "overnightTrainHours": 12.5,
+      "verify": true
+    },
+    {
+      "a": "hyderabad",
+      "b": "visakhapatnam",
+      "roadKm": 620,
+      "dayTrainHours": 8.5,
+      "overnightTrainHours": 12,
+      "verify": true
+    },
+    {
+      "a": "chennai",
+      "b": "visakhapatnam",
+      "roadKm": 790,
+      "dayTrainHours": null,
+      "overnightTrainHours": 12.5,
+      "verify": true
+    },
+    {
+      "a": "kolkata",
+      "b": "guwahati",
+      "roadKm": 1030,
+      "dayTrainHours": null,
+      "overnightTrainHours": 14,
+      "verify": true
+    },
+    {
+      "a": "jaipur",
+      "b": "ahmedabad",
+      "roadKm": 670,
+      "dayTrainHours": null,
+      "overnightTrainHours": 10,
+      "verify": true
+    }
+  ]
+}

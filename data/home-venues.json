@@ -1,0 +1,69 @@
+{
+  "_note": "Cricsheet has no home-team field. Home venues per season were read off the fixture list (the team that plays every match at a ground) and checked against the published schedule. The first venue is the team's base for travel. 2022 was a bio-bubble season: every team was based in Mumbai and no match had a real home venue.",
+  "franchises": {
+    "CSK": { "name": "Chennai Super Kings", "aliases": ["Chennai Super Kings"] },
+    "DC": { "name": "Delhi Capitals", "aliases": ["Delhi Capitals"] },
+    "GT": { "name": "Gujarat Titans", "aliases": ["Gujarat Titans"] },
+    "KKR": { "name": "Kolkata Knight Riders", "aliases": ["Kolkata Knight Riders"] },
+    "LSG": { "name": "Lucknow Super Giants", "aliases": ["Lucknow Super Giants"] },
+    "MI": { "name": "Mumbai Indians", "aliases": ["Mumbai Indians"] },
+    "PBKS": { "name": "Punjab Kings", "aliases": ["Punjab Kings"] },
+    "RR": { "name": "Rajasthan Royals", "aliases": ["Rajasthan Royals"] },
+    "RCB": {
+      "name": "Royal Challengers Bengaluru",
+      "aliases": ["Royal Challengers Bengaluru", "Royal Challengers Bangalore"]
+    },
+    "SRH": { "name": "Sunrisers Hyderabad", "aliases": ["Sunrisers Hyderabad"] }
+  },
+  "seasons": {
+    "2022": { "bubbleBase": "wankhede" },
+    "2023": {
+      "CSK": ["chennai"],
+      "DC": ["delhi"],
+      "GT": ["ahmedabad"],
+      "KKR": ["kolkata"],
+      "LSG": ["lucknow"],
+      "MI": ["wankhede"],
+      "PBKS": ["mohali", "dharamsala"],
+      "RR": ["jaipur", "guwahati"],
+      "RCB": ["bengaluru"],
+      "SRH": ["hyderabad"]
+    },
+    "2024": {
+      "CSK": ["chennai"],
+      "DC": ["delhi", "visakhapatnam"],
+      "GT": ["ahmedabad"],
+      "KKR": ["kolkata"],
+      "LSG": ["lucknow"],
+      "MI": ["wankhede"],
+      "PBKS": ["mullanpur", "dharamsala"],
+      "RR": ["jaipur", "guwahati"],
+      "RCB": ["bengaluru"],
+      "SRH": ["hyderabad"]
+    },
+    "2025": {
+      "CSK": ["chennai"],
+      "DC": ["delhi", "visakhapatnam"],
+      "GT": ["ahmedabad"],
+      "KKR": ["kolkata"],
+      "LSG": ["lucknow"],
+      "MI": ["wankhede"],
+      "PBKS": ["mullanpur", "dharamsala"],
+      "RR": ["jaipur", "guwahati"],
+      "RCB": ["bengaluru"],
+      "SRH": ["hyderabad"]
+    },
+    "2026": {
+      "CSK": ["chennai"],
+      "DC": ["delhi"],
+      "GT": ["ahmedabad"],
+      "KKR": ["kolkata"],
+      "LSG": ["lucknow"],
+      "MI": ["wankhede"],
+      "PBKS": ["mullanpur", "dharamsala"],
+      "RR": ["jaipur", "guwahati"],
+      "RCB": ["bengaluru", "raipur"],
+      "SRH": ["hyderabad"]
+    }
+  }
+}

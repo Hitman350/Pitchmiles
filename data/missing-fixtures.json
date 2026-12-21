@@ -1,0 +1,33 @@
+{
+  "_note": "League matches abandoned without a ball bowled. Cricsheet has no file for them, but both teams still travelled to the venue, so they count for travel and are excluded from results.",
+  "fixtures": [
+    {
+      "season": 2024,
+      "date": "2024-05-13",
+      "venue": "ahmedabad",
+      "teams": ["GT", "KKR"],
+      "result": "abandoned"
+    },
+    {
+      "season": 2024,
+      "date": "2024-05-16",
+      "venue": "hyderabad",
+      "teams": ["SRH", "GT"],
+      "result": "abandoned"
+    },
+    {
+      "season": 2024,
+      "date": "2024-05-19",
+      "venue": "guwahati",
+      "teams": ["RR", "KKR"],
+      "result": "abandoned"
+    },
+    {
+      "season": 2025,
+      "date": "2025-05-17",
+      "venue": "bengaluru",
+      "teams": ["RCB", "KKR"],
+      "result": "abandoned"
+    }
+  ]
+}

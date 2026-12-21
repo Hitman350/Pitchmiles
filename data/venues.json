@@ -1,0 +1,203 @@
+{
+  "_note": "Venue strings from Cricsheet 2022-2026 mapped to one id each. Coordinates are stadium locations (approximate, to about 0.01 degrees). hub groups venues in one metro area for rail and road routes.",
+  "venues": [
+    {
+      "id": "wankhede",
+      "name": "Wankhede Stadium",
+      "city": "Mumbai",
+      "hub": "mumbai",
+      "lat": 18.9389,
+      "lon": 72.8258,
+      "aliases": ["Wankhede Stadium, Mumbai", "Wankhede Stadium"]
+    },
+    {
+      "id": "brabourne",
+      "name": "Brabourne Stadium",
+      "city": "Mumbai",
+      "hub": "mumbai",
+      "lat": 18.9322,
+      "lon": 72.8247,
+      "aliases": ["Brabourne Stadium, Mumbai", "Brabourne Stadium"]
+    },
+    {
+      "id": "dypatil",
+      "name": "Dr DY Patil Sports Academy",
+      "city": "Navi Mumbai",
+      "hub": "mumbai",
+      "lat": 19.042,
+      "lon": 73.027,
+      "aliases": [
+        "Dr DY Patil Sports Academy, Navi Mumbai",
+        "Dr DY Patil Sports Academy, Mumbai",
+        "Dr DY Patil Sports Academy"
+      ]
+    },
+    {
+      "id": "mca_pune",
+      "name": "Maharashtra Cricket Association Stadium",
+      "city": "Pune",
+      "hub": "pune",
+      "lat": 18.6745,
+      "lon": 73.7068,
+      "aliases": ["Maharashtra Cricket Association Stadium, Pune", "Maharashtra Cricket Association Stadium"]
+    },
+    {
+      "id": "ahmedabad",
+      "name": "Narendra Modi Stadium",
+      "city": "Ahmedabad",
+      "hub": "ahmedabad",
+      "lat": 23.0917,
+      "lon": 72.5975,
+      "aliases": ["Narendra Modi Stadium, Ahmedabad", "Narendra Modi Stadium"]
+    },
+    {
+      "id": "mohali",
+      "name": "Punjab Cricket Association IS Bindra Stadium",
+      "city": "Mohali",
+      "hub": "chandigarh",
+      "lat": 30.6909,
+      "lon": 76.7375,
+      "aliases": [
+        "Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",
+        "Punjab Cricket Association IS Bindra Stadium, Mohali",
+        "Punjab Cricket Association IS Bindra Stadium"
+      ]
+    },
+    {
+      "id": "mullanpur",
+      "name": "Maharaja Yadavindra Singh International Cricket Stadium",
+      "city": "New Chandigarh",
+      "hub": "chandigarh",
+      "lat": 30.786,
+      "lon": 76.68,
+      "aliases": [
+        "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",
+        "Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",
+        "Maharaja Yadavindra Singh International Cricket Stadium"
+      ]
+    },
+    {
+      "id": "lucknow",
+      "name": "Ekana Cricket Stadium",
+      "city": "Lucknow",
+      "hub": "lucknow",
+      "lat": 26.8115,
+      "lon": 81.0093,
+      "aliases": [
+        "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+        "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium"
+      ]
+    },
+    {
+      "id": "hyderabad",
+      "name": "Rajiv Gandhi International Stadium",
+      "city": "Hyderabad",
+      "hub": "hyderabad",
+      "lat": 17.4065,
+      "lon": 78.5505,
+      "aliases": [
+        "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+        "Rajiv Gandhi International Stadium, Uppal",
+        "Rajiv Gandhi International Stadium"
+      ]
+    },
+    {
+      "id": "chennai",
+      "name": "MA Chidambaram Stadium",
+      "city": "Chennai",
+      "hub": "chennai",
+      "lat": 13.0628,
+      "lon": 80.2793,
+      "aliases": [
+        "MA Chidambaram Stadium, Chepauk, Chennai",
+        "MA Chidambaram Stadium, Chepauk",
+        "MA Chidambaram Stadium"
+      ]
+    },
+    {
+      "id": "delhi",
+      "name": "Arun Jaitley Stadium",
+      "city": "Delhi",
+      "hub": "delhi",
+      "lat": 28.6379,
+      "lon": 77.2432,
+      "aliases": ["Arun Jaitley Stadium, Delhi", "Arun Jaitley Stadium"]
+    },
+    {
+      "id": "guwahati",
+      "name": "Barsapara Cricket Stadium",
+      "city": "Guwahati",
+      "hub": "guwahati",
+      "lat": 26.1445,
+      "lon": 91.7362,
+      "aliases": ["Barsapara Cricket Stadium, Guwahati", "Barsapara Cricket Stadium"]
+    },
+    {
+      "id": "kolkata",
+      "name": "Eden Gardens",
+      "city": "Kolkata",
+      "hub": "kolkata",
+      "lat": 22.5646,
+      "lon": 88.3433,
+      "aliases": ["Eden Gardens, Kolkata", "Eden Gardens"]
+    },
+    {
+      "id": "bengaluru",
+      "name": "M Chinnaswamy Stadium",
+      "city": "Bengaluru",
+      "hub": "bengaluru",
+      "lat": 12.9788,
+      "lon": 77.5996,
+      "aliases": [
+        "M Chinnaswamy Stadium, Bengaluru",
+        "M Chinnaswamy Stadium, Bangalore",
+        "M Chinnaswamy Stadium"
+      ]
+    },
+    {
+      "id": "jaipur",
+      "name": "Sawai Mansingh Stadium",
+      "city": "Jaipur",
+      "hub": "jaipur",
+      "lat": 26.894,
+      "lon": 75.803,
+      "aliases": ["Sawai Mansingh Stadium, Jaipur", "Sawai Mansingh Stadium"]
+    },
+    {
+      "id": "dharamsala",
+      "name": "HPCA Stadium",
+      "city": "Dharamsala",
+      "hub": "dharamsala",
+      "lat": 32.1975,
+      "lon": 76.3259,
+      "aliases": [
+        "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+        "Himachal Pradesh Cricket Association Stadium"
+      ]
+    },
+    {
+      "id": "visakhapatnam",
+      "name": "ACA-VDCA Stadium",
+      "city": "Visakhapatnam",
+      "hub": "visakhapatnam",
+      "lat": 17.797,
+      "lon": 83.352,
+      "aliases": [
+        "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",
+        "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam"
+      ]
+    },
+    {
+      "id": "raipur",
+      "name": "Shaheed Veer Narayan Singh International Stadium",
+      "city": "Raipur",
+      "hub": "raipur",
+      "lat": 21.163,
+      "lon": 81.79,
+      "aliases": [
+        "Shaheed Veer Narayan Singh International Stadium, Raipur",
+        "Shaheed Veer Narayan Singh International Stadium"
+      ]
+    }
+  ]
+}
