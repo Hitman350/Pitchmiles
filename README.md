@@ -9,11 +9,11 @@ Ten IPL teams play 70 league matches across about 12 cities, each moving a party
 
 Built as a take-home for the Frigga Cloud Labs Software Developer Intern role (MERN, Code0).
 
-**Demo video (2 minutes)**: one continuous recording of the running app (React client, Express API, MongoDB Atlas). It walks through every page: switching seasons on the Overview, opening a team's route, changing the mode-switch assumptions (including a rejected input), running the optimiser live, and the Findings. Click the picture to play [docs/demo.mp4](docs/demo.mp4):
+**Demo video (2 minutes)**: one continuous recording of the running app (React client, Express API, MongoDB Atlas). It walks through every page: switching seasons on the Overview, opening a team's route, changing the mode-switch assumptions (including a rejected input), running the optimiser live, and the Findings. Below at 1.6× speed; the full-quality video is [docs/demo.mp4](docs/demo.mp4).
 
-[![Play the PitchMiles demo video](docs/screenshots/overview.png)](docs/demo.mp4)
+![PitchMiles demo: Overview, Team, Optimise and Findings](docs/demo.gif)
 
-It was recorded by `npm run demo:record` (Playwright driving Chrome) and converted to MP4.
+It was recorded by `npm run demo:record` (Playwright driving Chrome) and converted to MP4 and GIF.
 
 Screenshots of each page:
 
