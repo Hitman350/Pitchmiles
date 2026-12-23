@@ -531,9 +531,12 @@ td.rank {
 
 /* Cricket ball: spins while loading, rolls along the optimiser's progress bar. */
 .ball {
-  width: 1.1em;
-  height: 1.1em;
-  vertical-align: -0.2em;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  vertical-align: -7px;
+  flex-shrink: 0;
+  user-select: none;
 }
 .ball.spin {
   animation: ball-spin 0.9s linear infinite;
@@ -541,18 +544,18 @@ td.rank {
 .loading {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.55rem;
 }
 .progress-track {
   position: relative;
-  padding: 7px 0;
+  padding: 10px 0;
 }
 .ball.roll {
   position: absolute;
   top: 50%;
-  width: 20px;
-  height: 20px;
-  margin: -10px 0 0 -10px;
+  width: 26px;
+  height: 26px;
+  margin: -13px 0 0 -13px;
   transition: left 0.4s linear;
   animation: ball-spin 0.7s linear infinite;
 }

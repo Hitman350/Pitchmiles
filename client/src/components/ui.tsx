@@ -1,6 +1,7 @@
 import type { Mode } from '@pitchmiles/shared';
 import type { CSSProperties, ReactNode } from 'react';
 import { ApiError } from '../api/client.ts';
+import cricketBallSrc from '../assets/cricket-ball.webp';
 import { MODE_COLOR, MODE_DASH, MODE_LABEL } from '../format.ts';
 
 export function Tile({ label, value, sub }: { label: string; value: ReactNode; sub?: ReactNode }) {
@@ -52,16 +53,14 @@ export function QueryState({ isLoading, error }: { isLoading: boolean; error: un
 /** A red leather ball with its stitched seam; spins while loading and rolls along progress bars. */
 export function CricketBall({ className = '', style }: { className?: string; style?: CSSProperties }) {
   return (
-    <svg className={`ball ${className}`} style={style} viewBox="0 0 24 24" aria-hidden="true">
-      <circle cx="12" cy="12" r="11" fill="#b3202a" />
-      <path
-        d="M8 1.8c3.2 3.4 3.2 17 0 20.4M16 1.8c-3.2 3.4-3.2 17 0 20.4"
-        stroke="#f4e4cf"
-        strokeWidth="1.1"
-        strokeDasharray="1.4 1.3"
-        fill="none"
-      />
-    </svg>
+    <img
+      src={cricketBallSrc}
+      alt=""
+      aria-hidden="true"
+      draggable={false}
+      className={className ? `ball ${className}` : 'ball'}
+      style={style}
+    />
   );
 }
 
